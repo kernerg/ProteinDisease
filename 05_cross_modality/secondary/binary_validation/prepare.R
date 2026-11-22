@@ -1,0 +1,17 @@
+a<-commandArgs(TRUE);source(file.path(a[1],'common.R'))
+for(d in c('logs','replicates'))dir.create(file.path(BINARY_ROOT,d),recursive=TRUE,showWarnings=FALSE)
+c<-readRDS(file.path(Sys.getenv("PD_AUXILIARY_ROOT"), "metabolomic_pc_fixed_oct29/common_geometry.rds"));N<-c$N;ne<-c$ne0;Q<-qr.Q(c$qrC)[,seq_len(c$qrC$rank),drop=FALSE]
+C<-cbind(1,as.matrix(fread(file.path(Sys.getenv("PD_AUXILIARY_RESULTS_ROOT"), "gcta_multimodal_pilot_oct14/I10/qcovar.txt"),header=FALSE)[,-c(1,2)]));stopifnot(nrow(C)==N,max(abs(qr.resid(c$qrC,C)))<1e-7)
+# Column names are read from the original calibration fit, not guessed.
+spec<-readRDS(file.path(Sys.getenv("PD_AUXILIARY_ROOT"), "joint_binary_weighting_oct30/geometry.rds"));age<-spec$age;nonage<-spec$nonage;stopifnot(identical(spec$ids,c$ids),length(age)==N,nrow(nonage)==N)
+rm(spec);gc()
+K<-readRDS(file.path(ROOT,'KG.rds'));stopifnot(max(abs(K%*%Q))<1e-6,abs(sum(diag(K))/ne-1)<1e-7)
+e<-eigen(K,symmetric=TRUE);l<-e$values[seq_len(ne)];UG<-e$vectors[,seq_len(ne),drop=FALSE];stopifnot(min(l)>0,max(abs(crossprod(UG,Q)))<1e-6);rm(e)
+UP<-c$U0;lp<-c$lambda0;B<-crossprod(UG,UP);Guu<-crossprod(B,B*l);diagG2<-colSums(B^2*l^2);o<-list(B=B,lambdaP=lp,lambdaG=l,Guu=Guu,diagG2=diagG2,n_eff=ne)
+stopifnot(max(abs(crossprod(B)-diag(length(lp))))<1e-6,max(abs(crossprod(UG,K%*%UP)-B*l))<1e-5)
+g<-list(N=N,ne=ne,ids=c$ids,qrC=c$qrC,UP=UP,lambdaP=lp,UG=UG,lambdaG=l,o=o,age=age,nonage=nonage,diagP=rowSums(UP^2*rep(lp,each=N)),diagG=diag(K))
+saveRDS(g,file.path(BINARY_ROOT,'geometry.rds'),compress=FALSE)
+S<-rbind(data.table(model='protein',hP=c(0,.05,.2,.5),hG=0),data.table(model='protein_snp',hP=c(.2,0,.2),hG=c(0,.1,.1)))
+S[,setting:=paste0(model,'_P',hP,'_G',hG)];S<-S[,.(fixed_nonage_variance=c(0,.25)),by=names(S)];M<-S[,.(replicate=1:100),by=names(S)];M[,`:=`(id=.I,seed=202610310L+.I,chunk=(.I-1L)%/%5L+1L)];fwrite(M,file.path(BINARY_ROOT,'manifest.tsv'),sep='\t')
+writeLines(c('Full binary pipeline: real common-cohort protein/SNP kernels; monotone cumulative disease states from age-shifted threshold liability; 5% baseline prevalence; age coefficient 0.04; fixed nonage variance 0 or 0.25; exact same single-weight learning and reuse for P+G; primary estimated all-fixed-effect liability conversion.','100 replicates per setting; 14 settings; no Gaussian-outcome replicates in this validation. Unbounded estimates and failures are retained. No oracle quantities enter fitting or calibration.'),file.path(BINARY_ROOT,'README.txt'))
+writeLines('complete',file.path(BINARY_ROOT,'PREPARED'))

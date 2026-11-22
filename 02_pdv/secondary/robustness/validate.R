@@ -1,0 +1,5 @@
+library(data.table)
+x<-rbindlist(lapply(c('E11','N18','I10'),function(cd)fread(file.path('02_pdv/secondary/robustness/results',paste0(cd,'_00.tsv')))))
+stopifnot(nrow(x)==3L,all(is.finite(as.matrix(x[,.(primary,PSD_constrained,riskset_univariate,SE_analytical,age_only_transform,unaware_transform)]))),max(abs(x$primary_control_difference))<1e-5)
+fwrite(x,'02_pdv/secondary/robustness/pilot_validation.tsv',sep='\t')
+writeLines('Three expanded-design pilots reproduce primary PDV and pass validity checks','02_pdv/secondary/robustness/PILOT_VALIDATED')

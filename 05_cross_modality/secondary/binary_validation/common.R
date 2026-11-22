@@ -1,0 +1,6 @@
+CODE<-Sys.getenv('CROSS_MODALITY_FAST_CODE_ROOT',unset=file.path(Sys.getenv("CANONICAL_PAPER_ROOT"), "workflow/cross_modality/fast_weighted_bivariate"))
+source(file.path(CODE,'common.R'))
+BINARY_CODE<-file.path(CODE,'binary')
+BINARY_ROOT<-file.path(ROOT,'binary_validation')
+source(file.path(BINARY_CODE,'simulation_functions.R'))
+source(file.path(BINARY_CODE,'liability_scales.R'))

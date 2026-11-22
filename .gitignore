@@ -1,0 +1,36 @@
+# Local sessions and temporary files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+*.log
+
+# Controlled study data and generated outputs
+/SourceData/
+/data/
+/inputs/
+/results/
+/private/
+*.rds
+*.Rds
+*.rda
+*.rdata
+*.bed
+*.bim
+*.fam
+*.bgen
+*.pgen
+*.psam
+*.pvar
+*.csv
+*.tsv
+*.pdf
+*.png
+
+# Small, non-participant metadata required by the code
+!figures/metadata/highlight_diseases.tsv
+!figures/figure_index.tsv
+!tables/supplementary/results_sources.tsv
+!tables/main/leading_protein_annotations.csv

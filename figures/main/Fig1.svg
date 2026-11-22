@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" version="1.1" viewBox="0 0 1944.84 1226.54">
+  <!-- Generator: Adobe Illustrator 29.5.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 137)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #d8a13b;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19 {
+        fill: none;
+      }
+
+      .st0, .st6 {
+        stroke-width: 2.48px;
+      }
+
+      .st1 {
+        stroke: #5aba47;
+      }
+
+      .st1, .st7, .st14 {
+        stroke-width: 5px;
+      }
+
+      .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st8, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45 {
+        isolation: isolate;
+      }
+
+      .st20, .st21, .st22, .st23, .st25, .st26, .st27, .st28, .st46, .st29, .st31, .st34, .st35, .st37, .st40, .st44, .st45, .st47 {
+        fill: #0a2342;
+      }
+
+      .st20, .st23, .st44 {
+        font-size: 22px;
+      }
+
+      .st20, .st24, .st25, .st26, .st28, .st29, .st31, .st32, .st33, .st34, .st36, .st37, .st41, .st42, .st43, .st45 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .st2, .st3, .st4, .st48, .st49, .st50, .st10, .st11, .st12, .st51, .st52 {
+        stroke: #0a2342;
+      }
+
+      .st2, .st9 {
+        stroke-width: 2.2px;
+      }
+
+      .st3, .st53, .st48, .st54, .st55, .st56, .st50, .st13, .st52 {
+        stroke-width: 2px;
+      }
+
+      .st21, .st23, .st27, .st46, .st35, .st38, .st39, .st40 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st21, .st34 {
+        font-size: 19px;
+      }
+
+      .st22, .st27, .st46 {
+        font-size: 12px;
+      }
+
+      .st22, .st44 {
+        font-family: Arial-ItalicMT, Arial;
+        font-style: italic;
+      }
+
+      .st57 {
+        fill: #1f6fb5;
+      }
+
+      .st24, .st28, .st35, .st36, .st38, .st43 {
+        font-size: 20px;
+      }
+
+      .st24, .st32, .st33, .st49 {
+        fill: #fff;
+      }
+
+      .st4 {
+        stroke-width: 1.12px;
+      }
+
+      .st5, .st10, .st51, .st18 {
+        stroke-width: 3px;
+      }
+
+      .st5, .st13 {
+        stroke: #7a43c6;
+      }
+
+      .st58 {
+        fill: #e9edf2;
+      }
+
+      .st6 {
+        stroke: #1f6fb5;
+      }
+
+      .st25, .st33, .st39, .st42 {
+        font-size: 18px;
+      }
+
+      .st26, .st32, .st41 {
+        font-size: 16px;
+      }
+
+      .st59 {
+        fill: #7a43c6;
+      }
+
+      .st53, .st54, .st55, .st56, .st60 {
+        stroke: #fff;
+      }
+
+      .st53, .st61 {
+        fill: #2aa876;
+      }
+
+      .st29 {
+        font-size: 30px;
+      }
+
+      .st48, .st62, .st41 {
+        fill: #607080;
+      }
+
+      .st31 {
+        font-size: 12.76px;
+      }
+
+      .st54 {
+        fill: #d8a13b;
+      }
+
+      .st7 {
+        stroke: #e71e25;
+      }
+
+      .st55 {
+        fill: #5acaee;
+      }
+
+      .st8 {
+        opacity: .75;
+        stroke-dasharray: 5 6;
+      }
+
+      .st8, .st9 {
+        stroke: #607080;
+      }
+
+      .st8, .st60 {
+        stroke-width: 1.8px;
+      }
+
+      .st63 {
+        fill: #bb2025;
+      }
+
+      .st36 {
+        fill: #9da7b3;
+      }
+
+      .st37 {
+        font-size: 17px;
+      }
+
+      .st38 {
+        fill: #0b0b0b;
+      }
+
+      .st39, .st42, .st43 {
+        fill: #231f20;
+      }
+
+      .st56, .st60 {
+        fill: #b7c1cc;
+      }
+
+      .st49, .st11, .st17 {
+        stroke-width: 2.6px;
+      }
+
+      .st40 {
+        font-size: 15px;
+      }
+
+      .st50 {
+        fill: #3a83c6;
+      }
+
+      .st64 {
+        fill: #d94a59;
+      }
+
+      .st12 {
+        stroke-width: 2.5px;
+      }
+
+      .st51 {
+        fill: #fffdf8;
+      }
+
+      .st52 {
+        fill: #f7fbff;
+      }
+
+      .st45 {
+        font-size: 28px;
+      }
+
+      .st14 {
+        stroke: #fbaf41;
+      }
+
+      .st15 {
+        stroke: #d94a59;
+        stroke-dasharray: 10 8;
+        stroke-width: 2.8px;
+      }
+
+      .st16 {
+        stroke-width: 2.4px;
+      }
+
+      .st16, .st17, .st18, .st19 {
+        stroke: #231f20;
+      }
+
+      .st19 {
+        stroke-width: 3.2px;
+      }
+    </style>
+  </defs>
+  <rect class="st19" x="24.81" y="25.17" width="730" height="518" rx="34" ry="34"/>
+  <line class="st10" x1="98.81" y1="450.17" x2="98.81" y2="145.17"/>
+  <line class="st10" x1="98.81" y1="450.17" x2="678.81" y2="450.17"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st35" transform="translate(368.41 491.11)"><tspan x="0" y="0">Follow-up</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st15" x1="98.81" y1="289.17" x2="678.81" y2="289.17"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st36" transform="translate(536.79 314.17)"><tspan x="0" y="0">disease threshold</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st8" x1="183.81" y1="450.17" x2="183.81" y2="165.17"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st39" transform="translate(147.26 476.88)"><tspan x="0" y="0">0 (baseline)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st39" transform="translate(646.21 476.88)"><tspan x="0" y="0">10 years</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="st1" d="M268.46,447.87c101.47-25.01,224.68-55.44,413.08-102.12"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(395.61 153.97)"><tspan x="0" y="0">prevalent case</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(516.27 226.17)"><tspan x="0" y="0">incident case (0-10 y)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(637.35 384.41)"><tspan x="0" y="0">control</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st19" x="24.81" y="571.17" width="730" height="628" rx="34" ry="34"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st29" transform="translate(58.81 621.17)"><tspan x="0" y="0">f. Data</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st17" x="48.81" y="666.17" width="190" height="180" rx="24" ry="24"/>
+  <circle class="st57" cx="83.81" cy="736.17" r="8"/>
+  <rect class="st57" x="77.81" y="748.17" width="12" height="27" rx="5" ry="5"/>
+  <circle class="st57" cx="113.81" cy="736.17" r="8"/>
+  <rect class="st57" x="107.81" y="748.17" width="12" height="27" rx="5" ry="5"/>
+  <circle class="st57" cx="143.81" cy="736.17" r="8"/>
+  <rect class="st57" x="137.81" y="748.17" width="12" height="27" rx="5" ry="5"/>
+  <circle class="st57" cx="173.81" cy="736.17" r="8"/>
+  <rect class="st57" x="167.81" y="748.17" width="12" height="27" rx="5" ry="5"/>
+  <circle class="st57" cx="203.81" cy="736.17" r="8"/>
+  <rect class="st57" x="197.81" y="748.17" width="12" height="27" rx="5" ry="5"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st43" transform="translate(87.14 694.17)"><tspan x="0" y="0">UK Biobank</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st26" transform="translate(67.28 812.17)"><tspan x="0" y="0">~40,000 participants</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="st47" d="M0,0"/>
+  <path class="st57" d="M253.81,756.17" marker-end="url(#arrow)"/>
+  <rect class="st17" x="265.81" y="666.17" width="202" height="180" rx="24" ry="24"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st34" transform="translate(285.7 694.17)"><tspan x="0" y="0">Plasma proteomics</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st37" transform="translate(345.9 718.17)"><tspan x="0" y="0">(Olink)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect class="st52" x="359.74" y="745.65" width="18.72" height="51.84" rx="7.2" ry="7.2"/>
+    <path class="st64" d="M362.62,776.61h12.96v14.4c-4.32,4.32-8.64,4.32-12.96,0v-14.4Z"/>
+    <rect class="st50" x="358.3" y="734.85" width="21.6" height="12.96" rx="2.16" ry="2.16"/>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(312.74 827.12)"><tspan x="0" y="0">2,923 proteins</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="st47" d="M0,0"/>
+  <path class="st57" d="M474.81,760.51l40,20-40,20v-40Z"/>
+  <path class="st57" d="M494.81,756.17" marker-end="url(#arrow)"/>
+  <rect class="st17" x="518.81" y="666.17" width="209.96" height="180" rx="24" ry="24"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st34" transform="translate(541.61 694.17)"><tspan x="0" y="0">Incident diseases</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st37" transform="translate(588.23 718.17)"><tspan x="0" y="0">(ICD-10)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st51" x="546.76" y="744.6" width="44.1" height="55.44" rx="5.04" ry="5.04"/>
+  <rect class="st48" x="557.47" y="739.56" width="22.68" height="11.34" rx="4.41" ry="4.41"/>
+  <rect class="st64" x="565.66" y="759.09" width="6.3" height="17.64"/>
+  <rect class="st64" x="559.99" y="764.76" width="17.64" height="6.3"/>
+  <line class="st3" x1="554.95" y1="780.51" x2="582.67" y2="780.51"/>
+  <line class="st3" x1="554.95" y1="788.7" x2="582.67" y2="788.7"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st20" transform="translate(644.46 768.17)"><tspan x="0" y="0">125</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st20" transform="translate(616.33 791.27)"><tspan x="0" y="0">diseases</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st18" x1="372.81" y1="857.17" x2="372.81" y2="915.46"/>
+  <line class="st16" x1="57.37" y1="924.64" x2="717.04" y2="922.17"/>
+  <rect class="st16" x="48.81" y="944.17" width="218" height="211" rx="22" ry="22"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(119.8 981.17)"><tspan x="0" y="0">Genetics</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(85.8 1001.87)"><tspan x="0" y="0">(HapMap3 SNPs)</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <polyline class="st6" points="151.81 1048.54 155.27 1051.02 158.46 1053.5 161.12 1055.98 163.03 1058.46 164.06 1060.94 164.12 1063.42 163.19 1065.9 161.37 1068.38 158.78 1070.86 155.65 1073.34 152.2 1075.82 148.73 1078.3 145.5 1080.78 142.78 1083.26 140.77 1085.74 139.63 1088.22 139.47 1090.7 140.29 1093.18 142.02 1095.66 144.53 1098.14 147.61 1100.62 151.04 1103.1 154.52 1105.58 157.79 1108.06 160.58 1110.54 162.68 1113.02 163.92 1115.5 164.19 1117.98 163.48 1120.46 161.85 1122.94"/>
+  <polyline class="st0" points="151.81 1048.54 148.36 1051.02 145.17 1053.5 142.51 1055.98 140.59 1058.46 139.57 1060.94 139.51 1063.42 140.43 1065.9 142.26 1068.38 144.84 1070.86 147.98 1073.34 151.43 1075.82 154.9 1078.3 158.13 1080.78 160.85 1083.26 162.86 1085.74 163.99 1088.22 164.16 1090.7 163.34 1093.18 161.61 1095.66 159.1 1098.14 156.01 1100.62 152.59 1103.1 149.11 1105.58 145.84 1108.06 143.05 1110.54 140.95 1113.02 139.71 1115.5 139.44 1117.98 140.15 1120.46 141.78 1122.94"/>
+  <line class="st4" x1="161.12" y1="1055.98" x2="142.51" y2="1055.98"/>
+  <line class="st4" x1="163.19" y1="1065.9" x2="140.43" y2="1065.9"/>
+  <line class="st4" x1="152.2" y1="1075.82" x2="151.43" y2="1075.82"/>
+  <line class="st4" x1="140.77" y1="1085.74" x2="162.86" y2="1085.74"/>
+  <line class="st4" x1="142.02" y1="1095.66" x2="161.61" y2="1095.66"/>
+  <line class="st4" x1="154.52" y1="1105.58" x2="149.11" y2="1105.58"/>
+  <line class="st4" x1="163.92" y1="1115.5" x2="139.71" y2="1115.5"/>
+  <rect class="st16" x="280.81" y="944.17" width="218" height="211" rx="22" ry="22"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(317.27 980.17)"><tspan x="0" y="0">Baseline disease</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(322.81 1000.87)"><tspan x="0" y="0">history (ICD-10)</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st51" x="356.66" y="1048.25" width="59.5" height="74.8" rx="5.44" ry="5.44"/>
+  <rect class="st48" x="371.11" y="1041.45" width="30.6" height="15.3" rx="4.76" ry="4.76"/>
+  <rect class="st64" x="382.16" y="1067.8" width="8.5" height="23.8"/>
+  <rect class="st64" x="374.51" y="1075.45" width="23.8" height="8.5"/>
+  <line class="st3" x1="367.71" y1="1096.7" x2="405.11" y2="1096.7"/>
+  <line class="st3" x1="367.71" y1="1107.75" x2="405.11" y2="1107.75"/>
+  <rect class="st16" x="512.81" y="944.17" width="218" height="211" rx="22" ry="22"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(561.8 980.17)"><tspan x="0" y="0">Metabolomics</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st25" transform="translate(543.82 1000.87)"><tspan x="0" y="0">(Nightingale NMR)</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st13" x1="521.81" y1="1121.17" x2="721.81" y2="1121.17"/>
+  <polyline class="st5" points="523.06 1103.2 534.06 1103.2 539.06 1097.8 544.06 1103.2 554.06 1103.2 559.06 1080.25 564.06 1103.2 562.06 1103.2 567.06 1054.6 572.06 1103.2 572.06 1103.2 577.06 1089.7 582.06 1103.2 596.06 1103.2 601.06 1095.1 606.06 1103.2 614.06 1103.2 619.06 1074.85 624.06 1103.2 628.06 1103.2 633.06 1092.4 638.06 1103.2 644.06 1103.2 649.06 1094.42 654.06 1103.2 658.06 1103.2 663.06 1045.82 668.06 1103.2 668.06 1103.2 673.06 1096.45 678.06 1103.2 686.06 1103.2 691.06 1089.7 696.06 1103.2 702.06 1103.2 707.06 1095.78 712.06 1103.2 723.06 1103.2"/>
+  <rect class="st11" x="782.81" y="25.17" width="1138" height="259" rx="30" ry="30"/>
+  <rect class="st11" x="782.81" y="306.17" width="1138" height="288.8" rx="30" ry="30"/>
+  <rect class="st11" x="782.81" y="614.17" width="1138" height="261.14" rx="30" ry="30"/>
+  <rect class="st11" x="782.81" y="899.17" width="1138" height="300" rx="30" ry="30"/>
+  <rect class="st59" x="856.81" y="132.17" width="393.59" height="58"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st24" transform="translate(982.89 167.17)"><tspan x="0" y="0">PDV</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st55" x="1250.4" y="132.17" width="289.51" height="58"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(1292.35 167.17)"><tspan x="0" y="0">age + other covariates</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st56" x="1539.91" y="132.17" width="306.9" height="58"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(1652.77 167.17)"><tspan x="0" y="0">residual</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st12" x="856.81" y="132.17" width="990" height="58" rx="16" ry="16"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(869.78 251.86)"><tspan x="0" y="0">protein-associated disease liability</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st18" x1="1000.37" y1="198.17" x2="1000.28" y2="231.56"/>
+  <line class="st3" x1="860.81" y1="496.17" x2="1240.81" y2="496.17"/>
+  <line class="st3" x1="1462.81" y1="496.17" x2="1842.81" y2="496.17"/>
+  <rect class="st59" x="872.81" y="404.17" width="13" height="92" rx="2" ry="2"/>
+  <rect class="st59" x="893.81" y="444.17" width="13" height="52" rx="2" ry="2"/>
+  <rect class="st59" x="914.81" y="468.17" width="13" height="28" rx="2" ry="2"/>
+  <rect class="st59" x="935.81" y="478.17" width="13" height="18" rx="2" ry="2"/>
+  <rect class="st59" x="956.81" y="484.17" width="13" height="12" rx="2" ry="2"/>
+  <rect class="st59" x="977.81" y="486.17" width="13" height="10" rx="2" ry="2"/>
+  <rect class="st59" x="998.81" y="488.17" width="13" height="8" rx="2" ry="2"/>
+  <rect class="st59" x="1019.81" y="489.17" width="13" height="7" rx="2" ry="2"/>
+  <rect class="st59" x="1040.81" y="490.17" width="13" height="6" rx="2" ry="2"/>
+  <rect class="st59" x="1061.81" y="491.17" width="13" height="5" rx="2" ry="2"/>
+  <rect class="st59" x="1082.81" y="491.17" width="13" height="5" rx="2" ry="2"/>
+  <path class="st59" d="M1105.81,492.17h9c1.1,0,2,.9,2,2h0c0,1.1-.9,2-2,2h-9c-1.1,0-2-.9-2-2h0c0-1.1.9-2,2-2Z"/>
+  <path class="st59" d="M1126.81,492.17h9c1.1,0,2,.9,2,2h0c0,1.1-.9,2-2,2h-9c-1.1,0-2-.9-2-2h0c0-1.1.9-2,2-2Z"/>
+  <path class="st59" d="M1147.81,493.17h9c1.1,0,2,.67,2,1.5h0c0,.83-.9,1.5-2,1.5h-9c-1.1,0-2-.67-2-1.5h0c0-.83.9-1.5,2-1.5Z"/>
+  <path class="st59" d="M1168.81,493.17h9c1.1,0,2,.67,2,1.5h0c0,.83-.9,1.5-2,1.5h-9c-1.1,0-2-.67-2-1.5h0c0-.83.9-1.5,2-1.5Z"/>
+  <path class="st59" d="M1189.81,493.67h9c1.1,0,2,.56,2,1.25h0c0,.69-.9,1.25-2,1.25h-9c-1.1,0-2-.56-2-1.25h0c0-.69.9-1.25,2-1.25Z"/>
+  <rect class="st59" x="1474.81" y="446.17" width="13" height="50" rx="2" ry="2"/>
+  <rect class="st59" x="1495.81" y="450.17" width="13" height="46" rx="2" ry="2"/>
+  <rect class="st59" x="1516.81" y="453.17" width="13" height="43" rx="2" ry="2"/>
+  <rect class="st59" x="1537.81" y="455.17" width="13" height="41" rx="2" ry="2"/>
+  <rect class="st59" x="1558.81" y="457.17" width="13" height="39" rx="2" ry="2"/>
+  <rect class="st59" x="1579.81" y="459.17" width="13" height="37" rx="2" ry="2"/>
+  <rect class="st59" x="1600.81" y="462.17" width="13" height="34" rx="2" ry="2"/>
+  <rect class="st59" x="1621.81" y="463.17" width="13" height="33" rx="2" ry="2"/>
+  <rect class="st59" x="1642.81" y="465.17" width="13" height="31" rx="2" ry="2"/>
+  <rect class="st59" x="1663.81" y="466.17" width="13" height="30" rx="2" ry="2"/>
+  <rect class="st59" x="1684.81" y="467.17" width="13" height="29" rx="2" ry="2"/>
+  <rect class="st59" x="1705.81" y="469.17" width="13" height="27" rx="2" ry="2"/>
+  <rect class="st59" x="1726.81" y="470.17" width="13" height="26" rx="2" ry="2"/>
+  <rect class="st59" x="1747.81" y="472.17" width="13" height="24" rx="2" ry="2"/>
+  <rect class="st59" x="1768.81" y="473.17" width="13" height="23" rx="2" ry="2"/>
+  <rect class="st59" x="1789.81" y="475.17" width="13" height="21" rx="2" ry="2"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(1005.25 402.17)"><tspan x="0" y="0">Localized</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st28" transform="translate(1600.04 402.17)"><tspan x="0" y="0">Distributed</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st26" transform="translate(982.89 522.17)"><tspan x="0" y="0">protein importance</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st26" transform="translate(1584.89 522.17)"><tspan x="0" y="0">protein importance</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="st9" x1="895.81" y1="564.17" x2="1807.81" y2="564.17"/>
+  <circle class="st62" cx="895.81" cy="564.17" r="4"/>
+  <circle class="st62" cx="1807.81" cy="564.17" r="4"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st41" transform="translate(895.81 555.17)"><tspan x="0" y="0">few proteins</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st41" transform="translate(1712.13 555.17)"><tspan x="0" y="0">many proteins</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st42" transform="translate(1313.7 555.17)"><tspan x="0" y="0">localization</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(842.81 731.17)"><tspan x="0" y="0">Proteome</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st58" x="1005.81" y="715.17" width="365" height="20" rx="7" ry="7"/>
+  <rect class="st59" x="1005.81" y="715.17" width="175.2" height="20" rx="7" ry="7"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1389.81 731.17)"><tspan x="0" y="0">PDV</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(842.81 765.17)"><tspan x="0" y="0">Genetics</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st58" x="1005.81" y="749.17" width="365" height="20" rx="7" ry="7"/>
+  <rect class="st61" x="1005.81" y="749.17" width="94.9" height="20" rx="7" ry="7"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1389.81 765.17)"><tspan x="0" y="0">h²</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(842.81 799.17)"><tspan x="0" y="0">Disease history</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st58" x="1005.81" y="783.17" width="365" height="20" rx="7" ry="7"/>
+  <rect class="st63" x="1005.81" y="783.17" width="138.7" height="20" rx="7" ry="7"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1389.81 799.17)"><tspan x="0" y="0">δ²</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(842.81 833.17)"><tspan x="0" y="0">Metabolome</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st58" x="1005.81" y="817.17" width="365" height="20" rx="7" ry="7"/>
+  <rect class="st54" x="1005.81" y="817.17" width="113.15" height="20" rx="7" ry="7"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1389.81 833.17)"><tspan x="0" y="0">μ²</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1462.81 713.17)"><tspan x="0" y="0">Joint model</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st59" x="1463.12" y="729.17" width="79.29" height="46"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st32" transform="translate(1497.28 759.17)"><tspan x="0" y="0">P</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st53" x="1542.41" y="729.17" width="47.76" height="46"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st32" transform="translate(1560.07 759.17)"><tspan x="0" y="0">G</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st63" x="1590.17" y="729.17" width="71.64" height="46"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st32" transform="translate(1620.22 759.17)"><tspan x="0" y="0">D</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st54" x="1661.81" y="729.17" width="43.78" height="46"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st32" transform="translate(1677.04 759.17)"><tspan x="0" y="0">M</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st56" x="1705.59" y="729.17" width="155.22" height="46"/>
+  <rect class="st2" x="1462.81" y="729.17" width="398" height="46" rx="12" ry="12"/>
+  <path class="st2" d="M0,0"/>
+  <path class="st47" d="M1518.09,780.17l-11.5,23-11.5-23h23Z"/>
+  <path class="st47" d="M1506.59,803.17" marker-end="url(#arrow_navy)"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st25" transform="translate(1457.72 827.17)"><tspan x="0" y="0">conditional PDV (on G, D and/or M)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="st59" x="860.81" y="1013.17" width="277" height="36.5"/>
+  <rect class="st55" x="1137.81" y="1013.17" width="97" height="36.5"/>
+  <rect class="st60" x="1234.81" y="1013.17" width="176" height="38"/>
+  <rect class="st3" x="860.81" y="1013.17" width="550" height="38" rx="11" ry="11"/>
+  <rect class="st59" x="860.81" y="1099.17" width="235" height="38"/>
+  <rect class="st55" x="1095.81" y="1099.17" width="100.5" height="38"/>
+  <rect class="st60" x="1196.31" y="1099.17" width="214.5" height="38"/>
+  <rect class="st3" x="860.81" y="1099.17" width="550" height="38" rx="11" ry="11"/>
+  <g class="st30">
+    <text class="st37" transform="translate(800.27 1031.17)"><tspan x="0" y="0">0–5 y</tspan></text>
+  </g>
+  <g>
+    <text class="st27" transform="translate(793.38 1052)"><tspan x="0" y="0">(</tspan></text>
+    <text class="st22" transform="translate(798.04 1052)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st27" transform="translate(808.15 1054.8)"><tspan x="0" y="0">5</tspan></text>
+    <text class="st46" transform="translate(813.71 1052)"><tspan x="0" y="0" xml:space="preserve"> − </tspan></text>
+    <text class="st22" transform="translate(829.67 1052)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st27" transform="translate(839.78 1054.8)"><tspan x="0" y="0">0</tspan></text>
+    <text class="st46" transform="translate(845.34 1052)"><tspan x="0" y="0">)</tspan></text>
+  </g>
+  <g class="st30">
+    <text class="st37" transform="translate(790.82 1115.17)"><tspan x="0" y="0">5–10 y</tspan></text>
+  </g>
+  <g>
+    <text class="st27" transform="translate(787.82 1136)"><tspan x="0" y="0">(</tspan></text>
+    <text class="st22" transform="translate(792.48 1136)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st27" transform="translate(802.59 1138.8)"><tspan x="0" y="0">10</tspan></text>
+    <text class="st46" transform="translate(813.71 1136)"><tspan x="0" y="0" xml:space="preserve"> − </tspan></text>
+    <text class="st22" transform="translate(829.67 1136)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st27" transform="translate(839.78 1138.8)"><tspan x="0" y="0">5</tspan></text>
+    <text class="st46" transform="translate(845.34 1136)"><tspan x="0" y="0">)</tspan></text>
+  </g>
+  <line class="st18" x1="935.06" y1="1060.67" x2="935.06" y2="1089.67"/>
+  <g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st20" transform="translate(947.81 1079.17)"><tspan x="0" y="0">r</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st31" transform="translate(956.38 1086.5)"><tspan x="0" y="0">P</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <path class="st47" d="M62.6,68.24l-3.74-.67c.42-1.5,1.14-2.62,2.17-3.34s2.55-1.08,4.57-1.08c1.84,0,3.2.22,4.1.65s1.53.99,1.9,1.65c.37.67.55,1.9.55,3.68l-.04,4.8c0,1.37.07,2.38.2,3.02.13.65.38,1.35.74,2.09h-4.07c-.11-.27-.24-.68-.4-1.22-.07-.24-.12-.41-.15-.48-.7.68-1.46,1.2-2.26,1.54s-1.66.51-2.56.51c-1.6,0-2.86-.43-3.79-1.3s-1.38-1.97-1.38-3.3c0-.88.21-1.66.63-2.35.42-.69,1.01-1.21,1.77-1.58.76-.37,1.85-.69,3.27-.96,1.92-.36,3.26-.7,4-1.01v-.41c0-.79-.2-1.35-.59-1.69-.39-.34-1.13-.5-2.21-.5-.73,0-1.3.14-1.71.43s-.74.79-1,1.52h0ZM68.11,71.58c-.53.18-1.36.39-2.5.63s-1.89.48-2.24.72c-.54.38-.81.86-.81,1.45s.21,1.07.64,1.49.98.63,1.64.63c.74,0,1.45-.24,2.12-.73.5-.37.83-.83.98-1.36.11-.35.16-1.02.16-2.01v-.82h0Z"/>
+    <path class="st47" d="M76.21,79.05v-4.12h4.12v4.12h-4.12Z"/>
+    <path class="st47" d="M95.54,57.58h7.92c1.79,0,3.15.14,4.09.41,1.26.37,2.34,1.03,3.24,1.98s1.58,2.11,2.05,3.48.7,3.06.7,5.08c0,1.77-.22,3.29-.66,4.57-.54,1.56-1.3,2.83-2.3,3.79-.75.73-1.77,1.3-3.05,1.71-.96.3-2.24.45-3.84.45h-8.16v-21.47s.01,0,.01,0ZM99.88,61.21v14.22h3.24c1.21,0,2.08-.07,2.62-.21.7-.18,1.29-.47,1.75-.89s.84-1.11,1.14-2.07.44-2.27.44-3.93-.15-2.93-.44-3.82-.7-1.58-1.23-2.08-1.2-.83-2.01-1.01c-.61-.14-1.79-.21-3.56-.21,0,0-1.95,0-1.95,0Z"/>
+    <path class="st47" d="M117.19,61.39v-3.81h4.12v3.81h-4.12ZM117.19,79.05v-15.56h4.12v15.56h-4.12Z"/>
+    <path class="st47" d="M124.08,74.61l4.13-.63c.18.8.53,1.41,1.07,1.82s1.29.62,2.26.62c1.06,0,1.87-.2,2.4-.59.36-.27.54-.64.54-1.1,0-.31-.1-.57-.29-.78-.21-.2-.66-.38-1.38-.54-3.32-.73-5.42-1.4-6.31-2.01-1.23-.84-1.85-2.01-1.85-3.5,0-1.35.53-2.48,1.6-3.4s2.71-1.38,4.95-1.38,3.71.35,4.75,1.04c1.04.69,1.75,1.72,2.14,3.08l-3.88.72c-.17-.61-.48-1.07-.94-1.39s-1.13-.48-1.98-.48c-1.08,0-1.86.15-2.33.45-.31.21-.47.49-.47.83,0,.29.14.54.41.75.37.27,1.65.66,3.85,1.16s3.72,1.11,4.59,1.83c.86.73,1.29,1.75,1.29,3.06,0,1.43-.6,2.65-1.79,3.68s-2.95,1.54-5.29,1.54c-2.12,0-3.8-.43-5.03-1.29s-2.04-2.03-2.42-3.5h-.02Z"/>
+    <path class="st47" d="M151.22,74.1l4.1.69c-.53,1.5-1.36,2.65-2.5,3.43-1.14.79-2.56,1.18-4.27,1.18-2.71,0-4.71-.88-6.01-2.65-1.03-1.42-1.54-3.2-1.54-5.36,0-2.58.67-4.6,2.02-6.06s3.05-2.19,5.11-2.19c2.31,0,4.14.76,5.48,2.29s1.98,3.87,1.92,7.02h-10.31c.03,1.22.36,2.17,1,2.85s1.43,1.02,2.37,1.02c.64,0,1.19-.18,1.63-.53s.77-.92,1-1.7h0ZM151.45,69.94c-.03-1.19-.34-2.1-.92-2.72s-1.3-.93-2.14-.93c-.9,0-1.64.33-2.23.98s-.87,1.54-.86,2.67h6.15Z"/>
+    <path class="st47" d="M161.97,68.24l-3.74-.67c.42-1.5,1.14-2.62,2.17-3.34s2.55-1.08,4.57-1.08c1.84,0,3.2.22,4.1.65s1.53.99,1.9,1.65c.37.67.55,1.9.55,3.68l-.04,4.8c0,1.37.07,2.38.2,3.02.13.65.38,1.35.74,2.09h-4.07c-.11-.27-.24-.68-.4-1.22-.07-.24-.12-.41-.15-.48-.7.68-1.46,1.2-2.26,1.54s-1.66.51-2.56.51c-1.6,0-2.86-.43-3.79-1.3s-1.38-1.97-1.38-3.3c0-.88.21-1.66.63-2.35.42-.69,1.01-1.21,1.77-1.58.76-.37,1.85-.69,3.27-.96,1.92-.36,3.26-.7,4-1.01v-.41c0-.79-.2-1.35-.59-1.69-.39-.34-1.13-.5-2.21-.5-.73,0-1.3.14-1.71.43s-.74.79-1,1.52h0ZM167.48,71.58c-.53.18-1.36.39-2.5.63s-1.89.48-2.24.72c-.54.38-.81.86-.81,1.45s.21,1.07.64,1.49.98.63,1.64.63c.74,0,1.45-.24,2.12-.73.5-.37.83-.83.98-1.36.11-.35.16-1.02.16-2.01v-.82h.01Z"/>
+    <path class="st47" d="M174.13,74.61l4.13-.63c.18.8.53,1.41,1.07,1.82s1.29.62,2.26.62c1.06,0,1.87-.2,2.4-.59.36-.27.54-.64.54-1.1,0-.31-.1-.57-.29-.78-.21-.2-.66-.38-1.38-.54-3.32-.73-5.42-1.4-6.31-2.01-1.23-.84-1.85-2.01-1.85-3.5,0-1.35.53-2.48,1.6-3.4s2.71-1.38,4.95-1.38,3.71.35,4.75,1.04c1.04.69,1.75,1.72,2.14,3.08l-3.88.72c-.17-.61-.48-1.07-.94-1.39s-1.13-.48-1.98-.48c-1.08,0-1.86.15-2.33.45-.31.21-.47.49-.47.83,0,.29.14.54.41.75.37.27,1.65.66,3.85,1.16s3.72,1.11,4.59,1.83c.86.73,1.29,1.75,1.29,3.06,0,1.43-.6,2.65-1.79,3.68s-2.95,1.54-5.29,1.54c-2.12,0-3.8-.43-5.03-1.29s-2.04-2.03-2.42-3.5h-.02Z"/>
+    <path class="st47" d="M201.27,74.1l4.1.69c-.53,1.5-1.36,2.65-2.5,3.43-1.14.79-2.56,1.18-4.27,1.18-2.71,0-4.71-.88-6.01-2.65-1.03-1.42-1.54-3.2-1.54-5.36,0-2.58.67-4.6,2.02-6.06s3.05-2.19,5.11-2.19c2.31,0,4.14.76,5.48,2.29s1.98,3.87,1.92,7.02h-10.31c.03,1.22.36,2.17,1,2.85s1.43,1.02,2.37,1.02c.64,0,1.19-.18,1.63-.53s.77-.92,1-1.7h0ZM201.51,69.94c-.03-1.19-.34-2.1-.92-2.72s-1.3-.93-2.14-.93c-.9,0-1.64.33-2.23.98s-.87,1.54-.86,2.67h6.15Z"/>
+    <path class="st47" d="M217.28,79.05v-21.47h4.12v21.47h-4.12Z"/>
+    <path class="st47" d="M225.62,61.39v-3.81h4.12v3.81h-4.12ZM225.62,79.05v-15.56h4.12v15.56h-4.12Z"/>
+    <path class="st47" d="M237.03,68.24l-3.74-.67c.42-1.5,1.14-2.62,2.17-3.34s2.55-1.08,4.57-1.08c1.84,0,3.2.22,4.1.65s1.53.99,1.9,1.65c.37.67.55,1.9.55,3.68l-.04,4.8c0,1.37.07,2.38.2,3.02.13.65.38,1.35.74,2.09h-4.07c-.11-.27-.24-.68-.4-1.22-.07-.24-.12-.41-.15-.48-.7.68-1.46,1.2-2.26,1.54s-1.66.51-2.56.51c-1.6,0-2.86-.43-3.79-1.3s-1.38-1.97-1.38-3.3c0-.88.21-1.66.63-2.35.42-.69,1.01-1.21,1.77-1.58.76-.37,1.85-.69,3.27-.96,1.92-.36,3.26-.7,4-1.01v-.41c0-.79-.2-1.35-.59-1.69-.39-.34-1.13-.5-2.21-.5-.73,0-1.3.14-1.71.43s-.74.79-1,1.52h0ZM242.54,71.58c-.53.18-1.36.39-2.5.63s-1.89.48-2.24.72c-.54.38-.81.86-.81,1.45s.21,1.07.64,1.49.98.63,1.64.63c.74,0,1.45-.24,2.12-.73.5-.37.83-.83.98-1.36.11-.35.16-1.02.16-2.01v-.82h.01Z"/>
+    <path class="st47" d="M250.46,79.05v-21.47h4.12v7.73c1.27-1.45,2.77-2.17,4.51-2.17,1.89,0,3.46.69,4.7,2.06,1.24,1.37,1.86,3.34,1.86,5.91s-.63,4.7-1.9,6.14-2.8,2.15-4.61,2.15c-.89,0-1.77-.22-2.63-.67-.86-.44-1.61-1.1-2.23-1.97v2.29h-3.82ZM254.55,70.94c0,1.61.25,2.8.76,3.57.71,1.09,1.66,1.64,2.84,1.64.91,0,1.68-.39,2.32-1.16.64-.78.96-2,.96-3.67,0-1.78-.32-3.06-.97-3.85-.64-.79-1.47-1.18-2.48-1.18s-1.81.38-2.46,1.15c-.65.77-.98,1.93-.98,3.49h.01Z"/>
+    <path class="st47" d="M268.96,61.39v-3.81h4.12v3.81h-4.12ZM268.96,79.05v-15.56h4.12v15.56h-4.12Z"/>
+    <path class="st47" d="M277.3,79.05v-21.47h4.12v21.47h-4.12Z"/>
+    <path class="st47" d="M285.63,61.39v-3.81h4.12v3.81h-4.12ZM285.63,79.05v-15.56h4.12v15.56h-4.12Z"/>
+    <path class="st47" d="M301.1,63.5v3.28h-2.81v6.27c0,1.27.03,2.01.08,2.22s.18.38.37.52.42.21.7.21c.38,0,.93-.13,1.66-.4l.35,3.19c-.96.41-2.04.62-3.25.62-.74,0-1.41-.12-2.01-.37s-1.03-.57-1.31-.97-.47-.93-.58-1.6c-.09-.48-.13-1.45-.13-2.9v-6.78h-1.89v-3.28h1.89v-3.09l4.13-2.4v5.49h2.81-.01Z"/>
+    <path class="st47" d="M302.01,63.5h4.38l3.72,11.04,3.63-11.04h4.26l-5.49,14.97-.98,2.71c-.36.91-.71,1.6-1.03,2.08s-.7.87-1.13,1.17c-.42.3-.95.53-1.57.7s-1.32.25-2.1.25-1.57-.08-2.33-.25l-.37-3.22c.64.13,1.23.19,1.74.19.96,0,1.67-.28,2.12-.84s.81-1.28,1.05-2.15l-5.92-15.6h.02Z"/>
+    <path class="st47" d="M342.54,68.1l-4.06.73c-.14-.81-.45-1.42-.93-1.83s-1.11-.62-1.88-.62c-1.03,0-1.84.35-2.45,1.06-.61.71-.92,1.89-.92,3.55,0,1.85.31,3.15.93,3.91s1.45,1.14,2.5,1.14c.78,0,1.42-.22,1.92-.67.5-.44.85-1.21,1.05-2.29l4.04.69c-.42,1.86-1.23,3.26-2.42,4.2s-2.79,1.42-4.79,1.42c-2.28,0-4.09-.72-5.44-2.15s-2.03-3.42-2.03-5.96.68-4.57,2.04-6,3.19-2.15,5.51-2.15c1.89,0,3.4.41,4.52,1.22,1.12.82,1.92,2.06,2.41,3.73v.02h0Z"/>
+    <path class="st47" d="M349.76,57.58v7.9c1.33-1.55,2.92-2.33,4.76-2.33.95,0,1.8.18,2.56.53s1.33.8,1.72,1.35c.38.55.65,1.15.79,1.82.14.66.21,1.69.21,3.09v9.13h-4.12v-8.22c0-1.63-.08-2.67-.23-3.11s-.43-.79-.83-1.05-.89-.39-1.49-.39c-.68,0-1.29.17-1.83.5s-.93.83-1.18,1.5-.37,1.66-.37,2.97v7.79h-4.12v-21.47h4.13,0Z"/>
+    <path class="st47" d="M367.06,68.24l-3.74-.67c.42-1.5,1.14-2.62,2.17-3.34s2.55-1.08,4.57-1.08c1.84,0,3.2.22,4.1.65s1.53.99,1.9,1.65c.37.67.55,1.9.55,3.68l-.04,4.8c0,1.37.07,2.38.2,3.02.13.65.38,1.35.74,2.09h-4.07c-.11-.27-.24-.68-.4-1.22-.07-.24-.12-.41-.15-.48-.7.68-1.46,1.2-2.26,1.54s-1.66.51-2.56.51c-1.6,0-2.86-.43-3.79-1.3-.92-.87-1.38-1.97-1.38-3.3,0-.88.21-1.66.63-2.35.42-.69,1.01-1.21,1.77-1.58.76-.37,1.85-.69,3.27-.96,1.92-.36,3.26-.7,4-1.01v-.41c0-.79-.2-1.35-.59-1.69-.39-.34-1.13-.5-2.21-.5-.73,0-1.3.14-1.71.43s-.74.79-1,1.52h0ZM372.57,71.58c-.53.18-1.36.39-2.5.63s-1.89.48-2.24.72c-.54.38-.81.86-.81,1.45s.21,1.07.64,1.49.98.63,1.64.63c.74,0,1.45-.24,2.12-.73.5-.37.83-.83.98-1.36.11-.35.16-1.02.16-2.01v-.82h0Z"/>
+    <path class="st47" d="M394.82,79.05h-4.12v-7.94c0-1.68-.09-2.77-.26-3.26-.18-.49-.46-.88-.86-1.15-.39-.27-.87-.41-1.43-.41-.71,0-1.35.2-1.92.59s-.96.91-1.17,1.55-.31,1.84-.31,3.57v7.05h-4.12v-15.56h3.82v2.29c1.36-1.76,3.07-2.64,5.13-2.64.91,0,1.74.16,2.49.49s1.32.75,1.71,1.25c.38.51.65,1.08.8,1.73s.23,1.57.23,2.77v9.67h.01Z"/>
+    <path class="st47" d="M398.62,80.08l4.7.57c.08.55.26.92.54,1.13.39.29,1.01.44,1.85.44,1.07,0,1.88-.16,2.42-.48.36-.21.63-.56.82-1.04.13-.34.19-.97.19-1.89v-2.27c-1.23,1.68-2.78,2.52-4.66,2.52-2.09,0-3.75-.88-4.97-2.65-.96-1.4-1.44-3.13-1.44-5.21,0-2.61.63-4.6,1.88-5.98,1.25-1.38,2.81-2.07,4.68-2.07s3.51.84,4.76,2.53v-2.18h3.85v13.96c0,1.84-.15,3.21-.45,4.12s-.73,1.62-1.27,2.14-1.28.92-2.19,1.22c-.91.29-2.07.44-3.46.44-2.64,0-4.51-.45-5.61-1.35-1.1-.9-1.66-2.05-1.66-3.44,0-.14,0-.3.01-.5h0ZM402.29,70.95c0,1.65.32,2.86.96,3.63s1.43,1.15,2.37,1.15c1.01,0,1.86-.39,2.55-1.18s1.04-1.95,1.04-3.49-.33-2.81-1-3.59-1.5-1.17-2.52-1.17-1.8.38-2.44,1.15c-.64.77-.96,1.94-.96,3.51h0Z"/>
+    <path class="st47" d="M426.33,74.1l4.1.69c-.53,1.5-1.36,2.65-2.5,3.43-1.14.79-2.56,1.18-4.27,1.18-2.71,0-4.71-.88-6.01-2.65-1.03-1.42-1.54-3.2-1.54-5.36,0-2.58.67-4.6,2.02-6.06,1.35-1.46,3.05-2.19,5.11-2.19,2.31,0,4.14.76,5.48,2.29s1.98,3.87,1.92,7.02h-10.31c.03,1.22.36,2.17,1,2.85s1.43,1.02,2.37,1.02c.64,0,1.19-.18,1.63-.53s.77-.92,1-1.7h0ZM426.57,69.94c-.03-1.19-.34-2.1-.92-2.72s-1.3-.93-2.14-.93c-.9,0-1.64.33-2.23.98s-.87,1.54-.86,2.67h6.15Z"/>
+    <path class="st47" d="M432.56,74.61l4.13-.63c.18.8.53,1.41,1.07,1.82s1.29.62,2.26.62c1.06,0,1.87-.2,2.4-.59.36-.27.54-.64.54-1.1,0-.31-.1-.57-.29-.78-.21-.2-.66-.38-1.38-.54-3.32-.73-5.42-1.4-6.31-2.01-1.23-.84-1.85-2.01-1.85-3.5,0-1.35.53-2.48,1.6-3.4s2.71-1.38,4.95-1.38,3.71.35,4.75,1.04c1.04.69,1.75,1.72,2.14,3.08l-3.88.72c-.17-.61-.48-1.07-.94-1.39s-1.13-.48-1.99-.48c-1.08,0-1.86.15-2.33.45-.31.21-.47.49-.47.83,0,.29.14.54.41.75.37.27,1.65.66,3.85,1.16,2.19.5,3.72,1.11,4.59,1.83.86.73,1.29,1.75,1.29,3.06,0,1.43-.6,2.65-1.79,3.68s-2.95,1.54-5.29,1.54c-2.12,0-3.8-.43-5.03-1.29s-2.04-2.03-2.42-3.5h-.01Z"/>
+    <path class="st47" d="M461.93,79.05l-4.92-15.56h4l2.92,10.2,2.68-10.2h3.97l2.59,10.2,2.97-10.2h4.06l-5,15.56h-3.96l-2.68-10-2.64,10h-4,.01Z"/>
+    <path class="st47" d="M482.36,61.39v-3.81h4.12v3.81h-4.12ZM482.36,79.05v-15.56h4.12v15.56h-4.12Z"/>
+    <path class="st47" d="M497.83,63.5v3.28h-2.81v6.27c0,1.27.03,2.01.08,2.22s.18.38.37.52.42.21.7.21c.38,0,.93-.13,1.66-.4l.35,3.19c-.96.41-2.04.62-3.25.62-.74,0-1.41-.12-2.01-.37s-1.03-.57-1.31-.97-.47-.93-.58-1.6c-.09-.48-.13-1.45-.13-2.9v-6.78h-1.89v-3.28h1.89v-3.09l4.13-2.4v5.49h2.81-.01Z"/>
+    <path class="st47" d="M504.79,57.58v7.9c1.33-1.55,2.92-2.33,4.76-2.33.95,0,1.8.18,2.56.53.76.35,1.33.8,1.72,1.35.38.55.65,1.15.79,1.82.14.66.21,1.69.21,3.09v9.13h-4.12v-8.22c0-1.63-.08-2.67-.23-3.11s-.43-.79-.83-1.05c-.39-.26-.89-.39-1.49-.39-.68,0-1.29.17-1.83.5s-.93.83-1.18,1.5-.37,1.66-.37,2.97v7.79h-4.12v-21.47h4.13,0Z"/>
+    <path class="st47" d="M530.42,68.24l-3.74-.67c.42-1.5,1.14-2.62,2.17-3.34s2.55-1.08,4.57-1.08c1.84,0,3.2.22,4.1.65s1.53.99,1.9,1.65c.37.67.55,1.9.55,3.68l-.04,4.8c0,1.37.07,2.38.2,3.02.13.65.38,1.35.74,2.09h-4.07c-.11-.27-.24-.68-.4-1.22-.07-.24-.12-.41-.15-.48-.7.68-1.46,1.2-2.26,1.54s-1.66.51-2.56.51c-1.6,0-2.86-.43-3.79-1.3-.92-.87-1.38-1.97-1.38-3.3,0-.88.21-1.66.63-2.35.42-.69,1.01-1.21,1.77-1.58s1.85-.69,3.27-.96c1.92-.36,3.26-.7,4-1.01v-.41c0-.79-.2-1.35-.59-1.69-.39-.34-1.13-.5-2.21-.5-.73,0-1.3.14-1.71.43s-.74.79-1,1.52h0ZM535.93,71.58c-.53.18-1.36.39-2.5.63s-1.89.48-2.24.72c-.54.38-.81.86-.81,1.45s.21,1.07.64,1.49.98.63,1.64.63c.74,0,1.45-.24,2.12-.73.5-.37.83-.83.98-1.36.11-.35.16-1.02.16-2.01v-.82h.01Z"/>
+    <path class="st47" d="M543.65,80.08l4.7.57c.08.55.26.92.54,1.13.39.29,1.01.44,1.85.44,1.07,0,1.88-.16,2.42-.48.36-.21.63-.56.82-1.04.13-.34.19-.97.19-1.89v-2.27c-1.23,1.68-2.78,2.52-4.66,2.52-2.09,0-3.75-.88-4.97-2.65-.96-1.4-1.44-3.13-1.44-5.21,0-2.61.63-4.6,1.88-5.98,1.25-1.38,2.81-2.07,4.68-2.07s3.51.84,4.76,2.53v-2.18h3.85v13.96c0,1.84-.15,3.21-.45,4.12s-.73,1.62-1.27,2.14-1.28.92-2.19,1.22c-.91.29-2.07.44-3.46.44-2.64,0-4.51-.45-5.61-1.35s-1.66-2.05-1.66-3.44c0-.14,0-.3.01-.5h.01ZM547.33,70.95c0,1.65.32,2.86.96,3.63s1.43,1.15,2.37,1.15c1.01,0,1.86-.39,2.55-1.18s1.04-1.95,1.04-3.49-.33-2.81-1-3.59-1.5-1.17-2.52-1.17-1.8.38-2.44,1.15c-.64.77-.96,1.94-.96,3.51h0Z"/>
+    <path class="st47" d="M571.37,74.1l4.1.69c-.53,1.5-1.36,2.65-2.5,3.43-1.14.79-2.56,1.18-4.27,1.18-2.71,0-4.71-.88-6.01-2.65-1.03-1.42-1.54-3.2-1.54-5.36,0-2.58.67-4.6,2.02-6.06,1.35-1.46,3.05-2.19,5.11-2.19,2.31,0,4.14.76,5.48,2.29s1.98,3.87,1.92,7.02h-10.31c.03,1.22.36,2.17,1,2.85s1.43,1.02,2.37,1.02c.64,0,1.19-.18,1.63-.53s.77-.92,1-1.7h0ZM571.6,69.94c-.03-1.19-.34-2.1-.92-2.72s-1.3-.93-2.14-.93c-.9,0-1.64.33-2.23.98s-.87,1.54-.86,2.67h6.15,0Z"/>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st45" transform="translate(817.35 79.05)"><tspan x="0" y="0">b. Proteomic disease liability (PDV)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st45" transform="translate(817.35 354.17)"><tspan x="0" y="0">c. Localization across the proteome</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st45" transform="translate(818.52 670.17)"><tspan x="0" y="0">d. Overlap with other modalities</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st45" transform="translate(819.67 949.57)"><tspan x="0" y="0">e. Temporal architecture</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st33" transform="translate(939.3 1037.17)"><tspan x="0" y="0">PDV (0-5 years)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st33" transform="translate(905.98 1125.17)"><tspan x="0" y="0">PDV (5-10 years)</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="st14" d="M98.09,374.28c136.31-33.17,301.82-73.53,554.92-135.42"/>
+  <path class="st49" d="M463.12,706.17h61.39c13.25,0,24,10.75,24,24h0c0,13.25-10.75,24-24,24h-61.39c-13.25,0-24-10.75-24-24h0c0-13.25,10.75-24,24-24Z"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <text class="st42" transform="translate(451.89 736.17)"><tspan x="0" y="0">0-10 years</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="st7" d="M99.53,217.78c67.73-15.64,149.96-34.66,275.71-63.81"/>
+  <g class="st30">
+    <g class="st30">
+      <g class="st30">
+        <g class="st30">
+          <g class="st30">
+            <text class="st38" transform="translate(77.56 343.17) rotate(-90)"><tspan x="0" y="0">Liability</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <text class="st20" transform="translate(1505 978)"><tspan x="0" y="0">Cumulative disease status</tspan></text>
+  <text class="st21" transform="translate(1505 1009)"><tspan x="0" y="0">1 = diagnosed by that time</tspan></text>
+  <text class="st21" transform="translate(1505 1036)"><tspan x="0" y="0">0 = not diagnosed by that time</tspan></text>
+  <text class="st23" transform="translate(1551.23 1076)"><tspan x="0" y="0">At baseline (year 0)</tspan></text>
+  <text class="st23" transform="translate(1551.2 1111)"><tspan x="0" y="0">By year 5</tspan></text>
+  <g>
+    <text class="st44" transform="translate(1505 1076)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st40" transform="translate(1520.89 1080.4)"><tspan x="0" y="0">0</tspan></text>
+    <text class="st44" transform="translate(1505 1111)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st40" transform="translate(1520.89 1115.4)"><tspan x="0" y="0">5</tspan></text>
+    <text class="st44" transform="translate(1505 1146)"><tspan x="0" y="0">C</tspan></text>
+    <text class="st40" transform="translate(1520.89 1150.4)"><tspan x="0" y="0">10</tspan></text>
+  </g>
+  <text class="st23" transform="translate(1551.2 1146)"><tspan x="0" y="0">By year 10</tspan></text>
+</svg>
