@@ -1,0 +1,350 @@
+[
+  {
+    "number": 1,
+    "title": "Simulation diagnostics for proteomic disease variance and cross-interval correlation",
+    "paragraphs": [
+      [
+        "a",
+        "Bias after excluding prevalent cases, plotted against the correlation induced between the protein-associated and residual liability components among baseline-disease-free individuals. Points represent simulation replicates analyzed using binary incident phenotypes followed by liability conversion, or using the continuous latent liability directly. Bias is the estimate minus the generating PDV, in percentage points. The horizontal dashed line indicates zero bias."
+      ],
+      [
+        "b",
+        "Bivariate and trivariate REML estimates of 0–10-year PDV from the same simulation replicates. The dashed line indicates equality."
+      ],
+      [
+        "c",
+        "Empirical standard deviation of PDV estimates and root-mean-square analytical REML standard error, stratified by generating PDV and estimator. Univariate REML excludes prevalent cases; bivariate and trivariate REML retain them. Estimates are equally weighted across simulation settings with valid estimates and standard errors."
+      ],
+      [
+        "d",
+        "Empirical standard deviation and root-mean-square analytical standard error for the final selection-corrected proteomic correlation estimator. The underlying simulations hold the probability calibration and liability scales fixed; this panel assesses conditional analytical uncertainty."
+      ],
+      [
+        "",
+        "Error bars in c–d show 95% Monte Carlo intervals, rather than uncertainty for an individual disease. Panels a–c use the simulation normalization described in Methods. PDV, proteomic disease variance; REML, restricted maximum likelihood."
+      ]
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Cumulative contributions of proteomic axes after excluding PPC1",
+    "paragraphs": [
+      [
+        "a",
+        "Cumulative fractions of total proteomic variance and the incident-case-weighted mean disease-associated proteomic component captured by PPC2 through each successive PPC up to PPC10. PPC1 is omitted from the numerator; the denominators remain the original full-proteome totals. Thus, the curves are not renormalized to the variance remaining after removing PPC1. Disease-associated fractions use the primary covariate-adjusted analysis across 125 diseases."
+      ],
+      [
+        "",
+        "Points show full-sample estimates and error bars show ±1 participant-jackknife standard error. Cumulative fractions are summed within each of the 50 shared participant deletions before calculating uncertainty. PPC, protein principal component."
+      ]
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Measured and genetic correlates of the leading proteomic axes",
+    "paragraphs": [
+      [
+        "a",
+        "Total variance explained in PPC1–PPC10 by seven covariate blocks (upper strip) and each block’s unique contribution (heatmap), defined as the decrease in ordinary model R² when that block is removed. All block contributions are estimated jointly on the same 37,099 complete cases from the 43,738-person natural-PPC characterization cohort. Laboratory factors include eligible shipment plate, shipment batch, well position, processing-date and collection-to-assay interval variables. Invariant reagent-lot variables are excluded. Values are percentages."
+      ],
+      [
+        "b",
+        "The two strongest individual measured correlates of each PPC, ranked by partial R². Variables outside the demographic/lifestyle and ancestry blocks are tested conditional on those two blocks; a variable within either adjustment block is removed from its own adjustment set. Individual scans use available complete cases and include laboratory variables. Colors identify covariate blocks."
+      ],
+      [
+        "c",
+        "Common-SNP heritability of each PPC (points; ±1.96 analytical standard errors), alongside its fraction of total measured proteomic variance (bars)."
+      ],
+      [
+        "d",
+        "Squared PPC1 loadings across all 2,923 proteins, ordered from largest to smallest. The 343 high-loading proteins are highlighted."
+      ],
+      [
+        "e",
+        "Fractions of high-loading and background proteins with the indicated subcellular or secretion-related annotations. Annotation categories can overlap."
+      ],
+      [
+        "f",
+        "PPC1 genome-wide association results. The dashed line marks P=5×10⁻⁸; rs892090 near GP6 is highlighted."
+      ],
+      [
+        "g",
+        "Numbers of distinct pQTL target genes linked to PPC1 lead loci; GP6 is highlighted."
+      ],
+      [
+        "h",
+        "Overlap of the 343 high-loading proteins, accounting for half of PPC1’s total squared loading, with 25 hub signals identified from published UKB-PPP pQTL credible sets (Sun et al., 2023). Each representative hub variant belongs to credible sets for more than 100 proteins. Eleven overlap 98–332 high-loading proteins, compared with 0–6 for the other 14. More than 98% of effects on overlapping proteins have the same sign within each of these 11 hubs. These signals are not necessarily independent genomic loci or identified causal variants."
+      ],
+      [
+        "i",
+        "Pairwise Spearman correlations of the 11 hubs’ protein-effect profiles after removing their PPC1-aligned components. The exploratory analysis samples 269 proteins across the loading distribution; correlations use pairwise available proteins, are unweighted and do not correct correlated sampling errors. The median off-diagonal correlation is 0.11. These descriptive profiles do not establish distinct causal pathways."
+      ]
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Robustness of PDV estimation to modeling and inference choices",
+    "paragraphs": [
+      [
+        "a–d",
+        "Disease-level residual-liability PDV under the primary design versus analyses excluding prevalent cases (a), using a covariate-unaware liability transformation (b), using an age-only liability transformation (c), or constraining fitted covariance components to be positive semidefinite (d). In b–c, the REML model retains the primary fixed-effect covariates; only the observed-to-liability conversion changes. The primary model permits unrestricted symmetric protein covariance components while requiring the residual and total observation covariance matrices to remain positive definite."
+      ],
+      [
+        "e",
+        "Analytical REML versus participant-jackknife standard errors for individual diseases."
+      ],
+      [
+        "f",
+        "Standard errors of the incident-case-weighted mean PDV. The analytical calculation assumes independence across diseases; the participant jackknife retains their dependence."
+      ],
+      [
+        "g",
+        "Paired changes in incident-case-weighted mean PDV relative to the primary model for the four alternatives in a–d. Points show differences; error bars show ±1.96 paired participant-jackknife standard errors from 50 shared deletions, with weights recalculated within deletions."
+      ],
+      [
+        "",
+        "All disease-level comparisons include the same 125 diseases. Dashed diagonals indicate equality; the horizontal reference in g indicates zero difference. Numerical estimates remain unbounded and are not clipped."
+      ]
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Clinical and environmental information associated with proteomic disease variance",
+    "paragraphs": [
+      [
+        "a",
+        "Primary PDV estimates versus estimates obtained without covariate adjustment or with non-medication covariates only, across 125 diseases. Protein measurements, observed phenotypes and liability calibration use the corresponding covariate design in each analysis. Each PDV is relative to its own residual liability variance; the no-covariate design is relative to total liability. Dashed lines indicate equality."
+      ],
+      [
+        "b",
+        "PDV for obesity and type 2 diabetes under no adjustment, non-medication adjustment and the primary design including disease-specific targeted medications."
+      ],
+      [
+        "c–d",
+        "Incident-case-weighted contributions of covariates (c) and proteins (d) to total liability before and after adding nine environmental/lifestyle variables, covering physical activity, deprivation, television viewing, napping, sleeplessness, wheat avoidance, dietary patterns, alcohol frequency and air pollution. Both conditions use the same 122 diseases, excluding three with threshold-model separation, and the same disease weights. The primary design already includes smoking and alcohol-drinking status; the additional alcohol term measures frequency. PM10 is used for the primary air-pollution representation. These are point estimates; no environmental-analysis standard errors are shown."
+      ],
+      [
+        "e",
+        "Protein-associated total-liability components before and after additional adjustment for baseline HbA1c in type 2 diabetes (N=29,729) or creatinine-based eGFR in chronic kidney disease (N=29,645). Linear and three-degree-of-freedom natural-spline specifications are shown. Identical complete-case participants are retained across designs within each disease. Both protein measurements and phenotypes are adjusted, and liability calibration is refitted. Error bars show ±1.96 standard errors from 50 paired participant-jackknife deletions."
+      ],
+      [
+        "",
+        "Total-liability protein components in d–e are model-based rescalings of residual PDV by the estimated fraction of liability remaining after covariate adjustment, not independently estimated joint causal partitions. Environmental missing values were imputed as specified in Methods; baseline biomarker comparisons use complete cases."
+      ]
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Sensitivity of PDV to survival requirements and protein coverage",
+    "paragraphs": [
+      [
+        "a",
+        "Disease-specific 0–5-year PDV among 31,082 participants surviving ten years versus 32,360 surviving at least five years, including 1,278 who died during years 5–10. Both cohorts are analyzed using the same bivariate early-interval estimator, covariate definitions and calibration procedure. The dashed line indicates equality."
+      ],
+      [
+        "b",
+        "Incident-case-weighted mean 0–5-year PDV in the two cohorts. The 125 diseases and ten-year-survivor incident-case weights are held common between cohorts. Points show mean PDV; error bars show ±1.96 participant-jackknife standard errors. Paired differences use the same 50 deletion groups for overlapping participants; additional participants are assigned to those groups. The comparison assesses cohort sensitivity and does not establish the absence of selection bias."
+      ],
+      [
+        "c",
+        "PDV from five random panels at each of 1,500, 2,000 and 2,500 proteins. White points show panel-specific incident-case-weighted means; bars show their average. The same 124 diseases with valid fits in every panel are used throughout. This retained sensitivity analysis uses the earlier non-medication-covariate design and is not a rerun with the current targeted-medication covariates. No participant-resampling error bars are shown for this panel."
+      ],
+      [
+        "",
+        "All estimates are on the residual liability scale for their stated covariate design. A participant can contribute incident cases to more than one disease."
+      ]
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Validation and uncertainty of proteomic localization estimates",
+    "paragraphs": [
+      [
+        "a",
+        "Full-sample PDV versus P₅₀, the estimated number of prioritized proteins needed to recover half of full-proteome PDV, across 125 diseases. The P₅₀ axis is logarithmic."
+      ],
+      [
+        "b",
+        "Fractions of 100 simulation replicates per setting in which the grid-crossing or interpolated estimate is at least as large as the greedy-oracle P₅₀. The oracle uses the generating effects to prioritize proteins. Error bars show 95% Wilson binomial intervals."
+      ],
+      [
+        "c",
+        "Generating causal-protein counts and estimated or oracle localization counts, stratified by generating PDV. The logarithmic axis highlights the distinction between the number of causal proteins and the number needed to recover a given fraction of the proteomic component."
+      ],
+      [
+        "d",
+        "P₅₀ estimates for the 125 diseases ordered by their point estimates. Lines show 95% percentile intervals from 1,000 shared held-out-fold bootstrap resamples, conditional on the fitted rankings, models and calibrations. These are not participant-level model-retraining intervals."
+      ],
+      [
+        "",
+        "Disease-level P₅₀ estimates use the primary covariate design. Simulation controls retain their generating designs. Correlated proteins and finite training samples make P₅₀ an empirical localization statistic rather than a causal-protein count."
+      ]
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Effects of medication adjustment on protein rankings and localization",
+    "paragraphs": [
+      [
+        "a",
+        "P₅₀ estimates for type 2 diabetes and hypertension before targeted-medication adjustment and under the primary adjustment design. Labels show the point estimate ± its reported held-out-fold bootstrap standard error. These labels do not represent paired uncertainty for the difference between designs."
+      ],
+      [
+        "b",
+        "Ranks of GDF15 for type 2 diabetes and ACE for hypertension across the five outer training folds. Each is ranked first in all folds without targeted-medication adjustment; lines span the minimum to maximum ranks under the primary design. The rank axis is logarithmic."
+      ],
+      [
+        "c",
+        "Fitted single-protein liability contributions before and after adjustment for metformin (GDF15/type 2 diabetes) or ACE-inhibitor exposure (ACE/hypertension). This retained individual-drug sensitivity uses its original covariates and liability normalization and is distinct from the pooled targeted-medication design in panels a and b. Error bars show ±1.96 standard errors from 50 shared participant-jackknife deletions. These are fitted fixed-effect variance contributions, not held-out prediction r²."
+      ],
+      [
+        "d",
+        "Numbers of diseases for which CHGA or gastrin is the leading protein in all five folds, before targeted-medication adjustment and under the primary design."
+      ],
+      [
+        "",
+        "Comparisons describe treatment-associated changes in protein information and do not distinguish causal drug effects from underlying morbidity or other indications for treatment. P₅₀, proteins needed to recover half of full-proteome PDV."
+      ]
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Localization using BLUP and global elastic-net protein rankings",
+    "paragraphs": [
+      [
+        "a",
+        "P₅₀ obtained using BLUP versus global elastic-net rankings; both axes are logarithmic."
+      ],
+      [
+        "b",
+        "Area under the localization recovery curve, integrated over the fraction of measured proteins included, for the two ranking methods. This is the area under a proteomic-recovery curve, not a disease-prediction ROC AUC."
+      ],
+      [
+        "c",
+        "Global elastic net minus BLUP differences in incident-case-weighted mean P₅₀ and recovery-curve area. Points show paired differences; error bars show ±1.96 bootstrap standard errors. The same five held-out folds are resampled jointly across methods and diseases in 1,000 conditional bootstrap draws. Rankings, held-out fits and calibration denominators remain fixed."
+      ],
+      [
+        "",
+        "The comparison includes 118 matched diseases. Six diseases are ineligible because a training protein or residual variance is nonpositive, making the REML-derived penalty undefined; one additional disease is excluded because its primary held-out fit failed quality checks. Both methods use identical eligible diseases and incident-case weights. Dashed diagonals indicate equality; the reference in c indicates zero difference. Lower P₅₀ or greater recovery-curve area indicates more efficient localization."
+      ]
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Prediction sensitivities and comparisons with sparse protein models",
+    "paragraphs": [
+      [
+        "a",
+        "Protein-only residual-liability prediction r² for conventional BLUP versus BLUP+FE across 125 diseases. The dashed line indicates equality."
+      ],
+      [
+        "b",
+        "Paired BLUP+FE minus BLUP differences, ordered by the point difference. Lines show ±1.96 conditional standard errors from 50 shared participant-jackknife deletions; colors indicate whether the disease-level comparison passes Benjamini–Hochberg FDR<5% across 125 tests. The horizontal reference indicates zero."
+      ],
+      [
+        "c",
+        "Total-liability prediction r² across the same 26 CZ-matched diseases for clinical predictors alone and after adding published CZ scores, refitted CZ protein sets, independently selected fixed-effect-only protein models, BLUP+FE or recalibrated BLUP+FE. CZ weights are refitted by ridge regression with inner cross-validation; the fixed-effect-only model selects 0, 1, 2, 5, 10 or 20 proteins by inner cross-validation. Recalibration estimates the BLUP+FE coefficient using honest inner-fold scores. All models retain the same outer evaluation folds and clinical design. Error bars show ±1.96 standard errors from 50 shared participant-jackknife deletions, conditional on fitted predictors."
+      ],
+      [
+        "d",
+        "Clinical, clinical+CZ and clinical+BLUP+FE prediction in the medication-free sensitivity. This clinical baseline omits both targeted-medication indicators and age squared, so the contrast with c does not isolate medication adjustment alone. Error bars show ±1.96 conditional standard errors from 50 shared participant-jackknife deletions."
+      ],
+      [
+        "e",
+        "Prediction at 50%, 75% and 100% of the original outer-training size, with identical held-out participants and the same 26 diseases. Incomplete 25%-training results are excluded. Error bars show ±1.96 conditional standard errors from the saved shared participant deletions."
+      ],
+      [
+        "",
+        "Except in d, clinical predictors comprise age, age², sex, BMI, smoking, alcohol status and disease-specific targeted-medication indicators; blood-cell PCs are excluded. Panels a–b use covariate-adjusted protein scores and the residual liability scale; c–e include the clinical contribution and use the marginal interval transformation to the total liability scale. Across-disease means use incident-case weights. No values are clipped."
+      ]
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Combining proteomic predictors with external polygenic risk scores",
+    "paragraphs": [
+      [
+        "a",
+        "Liability-scale accuracy of PRS+BLUP+FE versus PRS+CZ after adjusting scores and phenotypes for the primary covariates, reported on the residual liability scale."
+      ],
+      [
+        "b",
+        "Accuracy after combining clinical predictors, PRS and either protein score, reported on the total liability scale using the marginal 0–10-year interval transformation. Each point in a–b represents one of hypertension (I10), angina (I20), heart failure (I50), chronic obstructive pulmonary disease (J44) or gout (M10). Dashed lines indicate equality."
+      ],
+      [
+        "c",
+        "Incident-case-weighted mean total-liability prediction r² for clinical+PRS alone and after adding CZ or BLUP+FE across these five diseases. Error bars show ±1.96 conditional standard errors from 1,000 shared participant-bootstrap resamples. Incident-case weights and paired comparisons are recomputed within resamples, while fitted scores and liability multipliers remain fixed."
+      ],
+      [
+        "",
+        "Clinical predictors comprise age, age², sex, BMI, smoking, alcohol status and disease-specific targeted medications, excluding blood-cell PCs. The five prespecified published PRS were trained using discovery GWAS excluding UK Biobank. Proteomic and combination models are evaluated using the same five outer folds; prediction calibration differs between covariate-adjusted scores (a) and total clinical-inclusive predictions (b–c). CZ denotes the published sparse proteomic predictor. The PRS choice for angina uses coronary heart disease as a proxy."
+      ]
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Transportability of proteomic scores across populations",
+    "paragraphs": [
+      [
+        "a–b",
+        "Incident-case-weighted prediction r² on the observed scale (a) and residual liability scale under a shared White British calibration (b). White British-trained BLUP+FE scores are evaluated without retraining in non-British European (N=3,852), South Asian (N=568) and African (N=955) participants and compared with White British out-of-fold predictions (N=31,082). Target BLUP+FE predictions average the five frozen outer-training models."
+      ],
+      [
+        "",
+        "Within each panel, the upper comparison uses 19 diseases meeting eligibility criteria in all four populations; the lower comparison evaluates BLUP+FE and published CZ scores across the eight eligible common CZ-matched diseases. Eligibility requires at least 20 incident cases, 20 nonincident participants and 100 participants in each population. All populations share the same disease set and frozen disease-specific White British incident-case weights within a comparison."
+      ],
+      [
+        "",
+        "Error bars are 95% percentile intervals from 1,000 participant-bootstrap draws within each population, shared across diseases and scores. Covariate adjustment is refitted within draws; fitted protein models, disease sets, weights and the complete disease-specific White British liability multiplier remain fixed. The multiplier is applied before averaging and is not re-estimated in the target populations. Therefore b uses a common reference calibration and does not establish ancestry-specific liability calibration or equivalence of predictive performance. Population definitions follow the cited self-report/British-PC classification. Historical training overlap for the published CZ scores cannot be verified."
+      ]
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Validation of covariance-moment variance-component estimation",
+    "paragraphs": [
+      [
+        "a",
+        "Mean protein-component estimates in Gaussian simulations with generating values 0%, 5%, 20% and 50%."
+      ],
+      [
+        "b",
+        "Mean protein and common-SNP components in Gaussian two-component simulations. Each setting has 1,000 replicates. Black horizontal marks in a–b indicate generating values; error bars show ±1.96 Monte Carlo standard errors of the means, not uncertainty for an individual disease."
+      ],
+      [
+        "c–e",
+        "Single-modality covariance-moment versus bivariate REML estimates for proteins (c), common SNPs (d) and baseline disease history (e), across 125 diseases in a matched 14,833-participant cohort. These retained implementation controls use the earlier covariate design, not the current targeted-medication design. Each paired comparison uses the same participants, modality representation and liability normalization. Dashed diagonals indicate equality; displayed correlations are unweighted Pearson correlations."
+      ],
+      [
+        "f",
+        "Variance associated with 27 metabolomic PCs, evaluated by the two implementations in the same retained cohort. Identical fixed-PC coefficients and noise correction make agreement here a computational control rather than independent validation of random-component estimation."
+      ],
+      [
+        "",
+        "Single-modality working covariance parameters are learned by the corresponding moment/Fisher-scoring procedure and then carried into joint models. These controls demonstrate agreement in the evaluated settings; they do not independently establish calibration of the current five-modality joint model, thresholded binary outcomes or every possible component configuration. Estimates are unrestricted and are not clipped."
+      ]
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Prediction and proteomic disease variance across incident intervals",
+    "paragraphs": [
+      [
+        "a–b",
+        "Disease-level full-sample PDV (a) and out-of-fold BLUP+FE prediction r² (b) during years 0–5 versus 5–10. The same 114 diseases with valid selection-corrected proteomic correlations are included. Dashed lines indicate equality."
+      ],
+      [
+        "c",
+        "Incident-case-weighted means of prediction r² and full-sample PDV in each interval. Both intervals use the same disease set and 0–10-year incident-case weights. PDV is not replaced by fold-wise localization estimates."
+      ],
+      [
+        "d",
+        "Cross-interval evaluation of early-targeted and late-targeted BLUP+FE scores against both early and late incident outcomes. Both target-specific scores derive from joint trivariate training models of baseline, early and late disease status, with interval-specific ranking and model selection. They are not fitted in disjoint early-only and late-only training cohorts. The scores remain fully out-of-fold for evaluation in either interval."
+      ],
+      [
+        "",
+        "Error bars in c–d show ±1.96 standard errors from 50 shared participant-jackknife deletions. Prediction scores remain fixed, and covariate residualization, incident-case weights and the relevant evaluation-interval liability conversion follow the validated deletion-specific analysis. The original diagonal evaluations were reproduced for every disease and deletion before cross-evaluation. All prediction quantities shown are covariate-adjusted and expressed on the residual liability scale. Across-disease recovery is defined as the ratio of weighted mean r² to weighted mean PDV using common diseases and weights, not an average of disease-specific ratios. Transfer comparisons and differences in recovery are descriptive diagnostics and do not establish why prediction accuracy declines."
+      ]
+    ]
+  }
+]

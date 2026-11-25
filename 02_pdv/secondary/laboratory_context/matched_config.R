@@ -1,0 +1,11 @@
+# All controlled data are read from SourceData; outputs stay under results.
+SOURCE_DATA_ROOT <- Sys.getenv('PD_SOURCE_ROOT')
+stopifnot(nzchar(SOURCE_DATA_ROOT),nzchar(Sys.getenv('PD_RUN_ROOT')))
+INPUT_BUILD_ROOT <- file.path(SOURCE_DATA_ROOT,'intermediate/protein_space')
+ANNEX_EXTENDED_COVARIATES <- file.path(SOURCE_DATA_ROOT,'raw/ukb/covariates/ukb31063.covars.extended_PPC.tsv.gz')
+ANNEX_EXTENDED_COVARIATE_BLOCKS <- file.path(SOURCE_DATA_ROOT,'raw/ukb/covariates/ukb31063.covars.extended_PPC.blocks.tsv')
+ANNEX_EXTENDED_COVARIATE_QC <- file.path(SOURCE_DATA_ROOT,'raw/ukb/covariates/ukb31063.covars.extended_PPC.QC.tsv')
+ANNEX_FIRST_OCCURRENCE_RDS <- file.path(SOURCE_DATA_ROOT,'raw/ukb/outcomes/ukb31063.first_occurrence.rds')
+ANNEX_PPC_ROOT <- file.path(Sys.getenv('PD_RUN_ROOT'),'02_pdv/secondary/laboratory_context')
+LAB_ASSESSMENT_FILE <- file.path(SOURCE_DATA_ROOT,'raw/ukb/assessment/ukb31063.675791.20231106.csv')
+LAB_METADATA_ROOT <- file.path(SOURCE_DATA_ROOT,'raw/olink/metadata')

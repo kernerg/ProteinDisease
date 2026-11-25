@@ -34,11 +34,3 @@ Nonpositive training variance makes the specified elastic-net penalty
 undefined. Invalid primary-reference fits and other exclusions are recorded;
 comparisons use the same eligible diseases and weights for both methods.
 
-## Figure and table
-
-```sh
-Rscript 03_localization/plot.R "$PD_RUN_ROOT"
-```
-
-Figure 4 combines localization and prediction, so the prediction inputs must
-also be ready. [Table 1](../tables/) summarizes consistently leading proteins.

@@ -2,7 +2,7 @@
 # from protein ranking, REML fitting and K selection for their calibration score.
 for(nm in c('lowrank_multivariate_reml.R','unbounded_lowrank_reml.R','bivariate_unbounded_lowrank_reml_feature_blup.R'))source(file.path(PACKAGE_ROOT,'core/model',nm))
 source(file.path(PACKAGE_ROOT,'paper/04_prediction/prediction_metrics.R'))
-source(file.path(PACKAGE_ROOT,'paper/04_prediction/primary/hybrid_topK_fixed_remainder_bivariate_unbounded_lowrank_reml_engine.R'))
+source(file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'),'04_prediction/primary/hybrid_topK_fixed_remainder_bivariate_unbounded_lowrank_reml_engine.R'))
 Y<-d$Y_cumulative;allfolds<-sort(unique(fold));grid<-as.integer(PREDICTION_HYBRID_K_GRID);den<-d$full_kernel_denominator
 ccache<-file.path(out,'inner_coefficients');dir.create(ccache,recursive=TRUE,showWarnings=FALSE)
 privatecache<-file.path(out,'temporary_spectra');dir.create(privatecache,showWarnings=FALSE)

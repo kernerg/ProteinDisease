@@ -6,28 +6,19 @@ suppressPackageStartupMessages({
   library(scales)
 })
 
-# Run from the checkout root. Read the outputs of the three simulation
-# collectors from one results directory and write only figure artifacts.
-args <- commandArgs(trailingOnly = TRUE)
-if (length(args) != 2L) {
-  stop("Usage: Rscript figures/main/fig02.R <run-directory> <output-directory>")
-}
-results_root <- normalizePath(args[1])
-simulation_root <- file.path(results_root, "01_simulations")
+# Canonical entry point: original plotting logic, with portable results paths.
+args <- commandArgs(trailingOnly=TRUE)
+if (length(args)!=2L) stop("Usage: Rscript figures/main/fig02.R RESULTS_ROOT FIGURE_DIRECTORY")
+RESULTS_ROOT <- normalizePath(args[1])
 FIGURE_DIR <- args[2]
-TABLE_DIR <- file.path(FIGURE_DIR, "tables")
+TABLE_DIR <- file.path(FIGURE_DIR,"tables")
 source("figures/R/manuscript_helpers.R")
 source("figures/R/main_figure_style.R")
-
 dir.create(FIGURE_DIR,recursive=TRUE,showWarnings=FALSE)
 dir.create(TABLE_DIR,recursive=TRUE,showWarnings=FALSE)
-
-sim_root <- file.path(simulation_root, "primary", "pdv_rp_validation")
-infile <- file.path(sim_root,"full","summary","pdv_estimator_validation_results.tsv")
-if (!file.exists(infile)) {
-  stop("Missing canonical full PDV-estimator simulation collection: ", infile,
-       "\nRun the PDV estimator simulation collector for the full design.")
-}
+sim_root <- file.path(RESULTS_ROOT,"01_simulations/primary/pdv_rp_validation")
+infile <- file.path(sim_root,"full/summary/pdv_estimator_validation_results.tsv")
+if (!file.exists(infile)) stop("Missing PDV replicate fits: ",infile)
 
 d <- fread(infile)
 
@@ -56,29 +47,6 @@ need <- c("family","estimator","estimand","estimate","fit_ok","true_value",
 miss <- setdiff(need,names(d))
 if (length(miss)) stop("Simulation table lacks columns: ",paste(miss,collapse=", "))
 d <- d[as.logical(fit_ok) & is.finite(estimate)]
-
-# Panel b uses the one-step unbounded rP estimator used in the real-data
-# temporal analysis. These simulations are collected separately by step 71.
-rp_infile <- file.path(
-  file.path(simulation_root, "primary", "rp_onestep_validation"), "full", "summary", "all_results.tsv"
-)
-if (!file.exists(rp_infile)) {
-  stop(
-    "Missing FINAL full one-step rP simulation collection: ", rp_infile,
-    "\nRun the full one-step correlation simulation and its collector.",
-    ""
-  )
-}
-d_rp <- fread(rp_infile)
-need_rp <- c(
-  "family","estimator","estimate","fit_ok","true_value",
-  "pdv_early","pdv_late","scenario_id","replicate_id"
-)
-miss_rp <- setdiff(need_rp,names(d_rp))
-if (length(miss_rp)) {
-  stop("One-step rP table lacks columns: ",paste(miss_rp,collapse=", "))
-}
-d_rp <- d_rp[as.logical(fit_ok) & is.finite(estimate)]
 
 # Color-blind-friendly Okabe-Ito colors used by the simulation figures.
 col_blue   <- "#0072B2"
@@ -204,7 +172,7 @@ pA <- ggplot()+
   scale_y_continuous(labels=label_percent(accuracy=1),
                      limits=c(ylo_A-y_pad_A,yhi_A+y_pad_A),
                      expand=expansion(mult=0))+
-  labs(x="Generating PDV",y="Estimated PDV",color=NULL)+
+  labs(x="True PDV",y="Estimated PDV",color=NULL)+
   main_figure_theme(base_size=12.0)+
   guides(color=guide_legend(override.aes=list(alpha=1)))+
   theme(
@@ -226,60 +194,34 @@ pA <- main_panel_tag(pA,"a")
 # Panel a comprises an overview and an age-sensitivity view. These are distinct
 # experiments: do not pool their replicates or equate a change of liability
 # transformation with a change of REML estimator.
-age_infile <- file.path(file.path(simulation_root, "secondary", "age_fixed_effect_robustness"),"full","summary",
-                        "age_liability_transform_summary.tsv")
-if (!file.exists(age_infile)) stop(
-  "Missing full age-strength simulation summary: ",age_infile,
-  "\nRun the age-liability simulation collector for the full design.")
-AGE <- fread(age_infile)
-require_columns(AGE,c("pdv_true","age_r2_true","liability_transform",
-                      "mean_estimate","ci95_mean_lower","ci95_mean_upper",
-                      "n_valid","n_replicates"),"full age-strength simulation summary")
-AGE <- AGE[liability_transform %in% c("age_aware","age_invariant") &
-           is.finite(pdv_true) & is.finite(age_r2_true)]
-if (!nrow(AGE)) stop("No age-strength scenarios in ",age_infile)
-if (anyDuplicated(AGE[,.(pdv_true,age_r2_true,liability_transform)]))
-  stop("Multiple scenarios share an age/PDV/transform coordinate; stratify before plotting.")
-if (any(AGE$n_valid < AGE$n_replicates,na.rm=TRUE))
-  warning("Age-strength simulations include failed fits; inspect the exported n_valid/n_replicates.")
-AGE <- AGE[n_valid > 1 & is.finite(mean_estimate) &
-           is.finite(ci95_mean_lower) & is.finite(ci95_mean_upper)]
-if (!nrow(AGE[abs(pdv_true-.20)<1e-12]))
-  stop("No usable true-PDV=20% age-strength simulations in ",age_infile)
-coverage <- AGE[,.(n_transforms=uniqueN(liability_transform)),by=.(pdv_true,age_r2_true)]
-if (any(coverage$n_transforms != 2L))
-  stop("An age/PDV setting is missing one of its two liability transformations.")
-AGE[,transform_label:=factor(liability_transform,
-  levels=c("age_aware","age_invariant"),
-  labels=c("Age-aware transformation","Age-invariant transformation"))]
+# FIG2B_RESIDUAL_VARIANCE_NORMALIZATION
+# Completed independent full-size validation: age-aware and age-unaware transforms
+# share the exact same observed-scale REML fit within every replicate.
+age_infile <- file.path(RESULTS_ROOT,"01_simulations/secondary/liability_normalization_validation/full/replicates.tsv")
+NORM <- fread(age_infile)
+# Preserve the fitted K/p ascertainment adjustment; change only variance normalization.
+NORM[,new:=old*(Vp+Ve)/(p*(1-p))]
+NORM[,normalization_version:="adjusted_observed_variance_v1"]
+stopifnot(nrow(NORM)==500L,all(NORM$fit_ok),all(NORM$N==30000L),
+          all(NORM$P==1000L),all(NORM$truth==.2),
+          all(NORM[, .N, by=age_r2]$N==100L),
+          all(is.finite(NORM$age_unaware)),all(is.finite(NORM$new)))
+NORM_LONG <- melt(NORM,id.vars=c("age_r2","replicate","truth"),
+  measure.vars=c("new","age_unaware"),variable.name="liability_transform",value.name="estimate")
+AGE <- NORM_LONG[,.(pdv_true=unique(truth),n_valid=.N,n_replicates=.N,
+  mean_estimate=mean(estimate),mcse_mean=sd(estimate)/sqrt(.N),
+  ci95_mean_lower=mean(estimate)-qt(.975,.N-1L)*sd(estimate)/sqrt(.N),
+  ci95_mean_upper=mean(estimate)+qt(.975,.N-1L)*sd(estimate)/sqrt(.N)),
+  by=.(age_r2_true=age_r2,liability_transform)]
+AGE[,transform_label:=factor(liability_transform,levels=c("new","age_unaware"),
+  labels=c("Transformation accounting for fixed-effect covariates","Transformation not accounting for fixed-effect covariates"))]
 AGE[,pdv_label:=paste0("Generating PDV = ",scales::percent(pdv_true,accuracy=1))]
-setorder(AGE,pdv_true,age_r2_true,liability_transform)
 AGE_TRUTH <- unique(AGE[,.(pdv_label,pdv_true)])
-AGE_COLS <- c("Age-aware transformation"=col_blue,
-              "Age-invariant transformation"="#666666")
-pAge <- ggplot(AGE,aes(x=age_r2_true,y=mean_estimate,
-                      color=transform_label,group=transform_label))+
-  geom_hline(data=AGE_TRUTH,aes(yintercept=pdv_true),
-             linetype="dashed",linewidth=.48,color="grey58")+
-  geom_errorbar(aes(ymin=ci95_mean_lower,ymax=ci95_mean_upper),
-                width=.006,linewidth=.75,position=position_dodge(width=.012))+
-  scale_color_manual(values=AGE_COLS)+
-  scale_x_continuous(labels=label_percent(accuracy=1),
-                     breaks=sort(unique(AGE$age_r2_true)))+
-  scale_y_continuous(labels=label_percent(accuracy=1))+
-  facet_wrap(~pdv_label,nrow=1)+
-  labs(x="Generating liability variance explained by age",y="Estimated PDV",
-       color=NULL,
-       subtitle="Same bivariate REML fit, two liability transformations")+
-  main_figure_theme(base_size=10.5)+
-  theme(legend.position="bottom",legend.direction="vertical",
-        legend.text=element_text(size=9),legend.key.height=grid::unit(.30,"cm"),
-        strip.background=element_blank(),strip.text=element_text(size=10),
-        plot.subtitle=element_text(size=9),plot.margin=margin(4,5,4,5))
-pA_overview <- pA
-pA <- pA_overview / pAge + plot_layout(heights=c(1.15,1))
-fwrite(AGE,file.path(TABLE_DIR,"Fig2a_age_strength_sensitivity.tsv"),sep="\t")
-
+AGE_COLS <- c("Transformation accounting for fixed-effect covariates"=col_blue,
+             "Transformation not accounting for fixed-effect covariates"="#666666")
+fwrite(AGE,file.path(TABLE_DIR,"Fig2b_age_normalization_validation.tsv"),sep="\t")
+fwrite(NORM,file.path(TABLE_DIR,"Fig2b_age_normalization_replicates.tsv"),sep="\t")
+writeLines("b, Mean estimated 0-10-year conditional liability-scale PDV from the same bivariate REML fits using the corrected age-aware transformation (blue) or the conventional age-unaware transformation (gray). Generating PDV is 20%; age explains 1%, 5%, 10%, 20% or 40% of total liability variance. Each setting contains 100 replicates with 30,000 individuals and 1,000 proteins. Age-threshold parameters are reestimated in each replicate. The age-aware transformation replaces the fitted adjusted-phenotype variance denominator with p(1-p), preserving the fitted threshold-density and K-versus-sample-prevalence factors. The age-unaware transformation uses the standard cumulative-prevalence density contrast without conditioning the thresholds on age. Both transformations use the same simulated phenotypes and observed-scale REML fit in every replicate. Dashed line: generating PDV. Error bars: 95% Student-t Monte Carlo confidence intervals for the mean, not confidence intervals for individual estimates.",file.path(TABLE_DIR,"Fig2b_legend.txt"))
 
 # Paired bivariate-vs-trivariate diagnostics from exactly the same simulated
 # scenario/replicate.  This is not plotted, but is exported with Fig. 2 so the
@@ -317,21 +259,33 @@ Psum <- P[, {
 #
 # Bars show 95% Monte Carlo confidence intervals for mean estimates.
 # -----------------------------------------------------------------------------
-B0 <- d_rp[
-  family=="rp_gaussian_exact" &
-  estimator=="one_step_unbounded_r_v9" &
-  is.finite(pdv_early) & is.finite(pdv_late) &
-  abs(pdv_early-.20)<1e-12 & abs(pdv_late-.20)<1e-12
-]
-if (!nrow(B0)) {
-  stop(
-    "No primary one-step exact-Gaussian rP simulation rows found in ",
-    rp_infile
-  )
-}
-
-B <- summarize_sim(B0, "true_value")
+# Frozen original binary-end-to-end simulation summary: panel c is unchanged.
+# Source and Monte Carlo uncertainty are retained in the adapter TSV.
+original_summary <- file.path(RESULTS_ROOT,"01_simulations/primary/rp_selection_validation/full/summary/uncorrected_binary_summary.tsv")
+B <- fread(original_summary)
+stopifnot(nrow(B)==6L, all(B$n>=100L))
+B[, `:=`(true_value=r_true, mean_estimate=mean,
+          mean_ci_low=mean-qt(.975,n-1L)*mcse,
+          mean_ci_high=mean+qt(.975,n-1L)*mcse)]
 setorder(B,true_value)
+
+# Final fixed-effect-adjusted simulation correction, identical estimator to
+# real data: full three-component mapping plus complete-functional one-step.
+# The original 600 normalized correction outputs are consolidated into one table.
+# Keep the original estimator selection and replicate checks below unchanged.
+correction_file <- file.path(RESULTS_ROOT,
+  "01_simulations/primary/rp_selection_validation/full/summary/original_normalized_corrected_points.tsv")
+corrected_raw <- fread(correction_file)
+D0 <- corrected_raw[method=="three_component" & assumed_residual_rho==0]
+stopifnot(nrow(D0)==600L, all(D0$status=="passed"),
+          all(is.finite(D0$corrected_one_step)),uniqueN(D0$id)==600L,
+          all(D0[, .N, by=true_r]$N==100L))
+D0[, `:=`(estimate=corrected_one_step,true_value=true_r,
+           scenario_id=paste0("rp_",true_r))]
+D <- summarize_sim(D0,"true_value")
+setorder(D,true_value)
+fwrite(D0,file.path(TABLE_DIR,"Fig2d_rP_corrected_replicates.tsv"),sep="\t")
+fwrite(D,file.path(TABLE_DIR,"Fig2d_rP_corrected_recovery.tsv"),sep="\t")
 
 # Visible range includes every Monte Carlo mean-CI endpoint.
 ylo_B <- min(c(-.05,B$mean_ci_low),na.rm=TRUE)
@@ -356,7 +310,7 @@ pB <- ggplot()+
     limits=c(ylo_B,yhi_B),
     expand=expansion(mult=0)
   )+
-  labs(x=expression(paste("Generating ",r[P])),
+  labs(x=expression(paste("True ",r[P])),
        y=expression(paste("Estimated ",r[P])))+
   coord_fixed(ratio=1,clip="off")+
   main_figure_theme(base_size=12.0)+
@@ -372,7 +326,7 @@ pB <- main_panel_tag(pB,"b")
 bar_theme <- function() {
   main_figure_theme(base_size=14)+
     theme(legend.position="bottom",legend.direction="vertical",
-          legend.text=element_text(size=11),
+          legend.text=element_text(size=9),
           legend.key.height=grid::unit(.35,"cm"),
           axis.text=element_text(size=12),axis.title=element_text(size=13),
           panel.grid.major.x=element_blank(),panel.grid.minor=element_blank(),
@@ -396,7 +350,8 @@ pA <- ggplot(A_bar,aes(scenario,mean_estimate,fill=estimator,group=estimator))+
     linetype="dashed",linewidth=.7,color="black")+
   scale_fill_manual(values=sim_cols,labels=short_labels,drop=FALSE)+
   scale_y_continuous(labels=label_percent(accuracy=1),expand=expansion(mult=c(.04,.06)))+
-  labs(x="Generating PDV",y="Mean estimated PDV",fill=NULL)+bar_theme()
+  labs(x="True PDV",y="Mean estimated PDV",fill=NULL)+bar_theme()
+pA <- pA + labs(title=NULL,subtitle=NULL)
 pA <- main_panel_tag(pA,"a")
 AGE_bar <- copy(AGE)
 AGE_bar[,age_setting:=factor(age_r2_true,levels=sort(unique(age_r2_true)),
@@ -410,30 +365,51 @@ pAge <- ggplot(AGE_bar,aes(age_setting,mean_estimate,
              linetype="dashed",linewidth=.7,color="black")+
   scale_fill_manual(values=AGE_COLS)+
   scale_y_continuous(labels=label_percent(accuracy=1),expand=expansion(mult=c(.02,.06)))+
-  facet_wrap(~pdv_label,nrow=1)+
-  labs(x="Liability variance explained\nby age",y="Mean estimated PDV",fill=NULL)+bar_theme()
-pAge <- main_panel_tag(pAge,"b")
-B_bar <- copy(B)
-B_bar[,scenario:=factor(true_value,levels=sort(unique(true_value)),
-  labels=format(sort(unique(true_value)),trim=TRUE,digits=3))]
-pB <- ggplot(B_bar,aes(scenario,mean_estimate))+
-  geom_col(fill=col_blue,width=.65)+
-  geom_errorbar(aes(ymin=mean_ci_low,ymax=mean_ci_high),width=.17,linewidth=.65)+
-  geom_segment(aes(x=as.numeric(scenario)-.4,xend=as.numeric(scenario)+.4,
-                   y=true_value,yend=true_value),linetype="dashed",linewidth=.7)+
-  scale_y_continuous(expand=expansion(mult=c(.04,.06)))+
-  labs(x=expression(paste("Generating ",r[P])),
-       y=expression(paste("Mean estimated ",r[P])))+bar_theme()+
-  theme(legend.position="none")
-pB <- main_panel_tag(pB,"c")
-FIG <- patchwork::wrap_plots(list(pA,pAge,pB),nrow=1,widths=c(1.15,1.15,1))
-ggsave(file.path(FIGURE_DIR,"Fig2.pdf"),FIG,width=13.5,height=4.9,device=grDevices::pdf,bg="white")
-ggsave(file.path(FIGURE_DIR,"Fig2.png"),FIG,width=13.5,height=4.9,dpi=400,bg="white")
-ggsave(file.path(FIGURE_DIR,"Fig2a.pdf"),pA,width=4.8,height=4.9,device=grDevices::pdf,bg="white")
-ggsave(file.path(FIGURE_DIR,"Fig2b.pdf"),pAge,width=4.8,height=4.9,device=grDevices::pdf,bg="white")
-ggsave(file.path(FIGURE_DIR,"Fig2c.pdf"),pB,width=4.3,height=4.9,device=grDevices::pdf,bg="white")
 
+  labs(x="Liability variance explained\nby fixed effects",y="Mean estimated PDV",fill=NULL)+bar_theme()
+pAge <- main_panel_tag(pAge,"b")
+# Grouped panel c: retain both estimators, replication counts and MC intervals.
+RP <- rbindlist(list(
+  data.table(true_value=B$true_value,mean_estimate=B$mean_estimate,
+    mean_ci_low=B$mean_ci_low,mean_ci_high=B$mean_ci_high,n=B$n,
+    estimator="Trivariate REML"),
+  data.table(true_value=D$true_value,mean_estimate=D$mean_estimate,
+    mean_ci_low=D$mean_ci_low,mean_ci_high=D$mean_ci_high,n=D$n_replicates,
+    estimator="Trivariate REML + bias correction")))
+RP[,estimator:=factor(estimator,levels=c("Trivariate REML",
+                                        "Trivariate REML + bias correction"))]
+RP[,scenario:=factor(true_value,levels=c(0,.5,.8,.95,.99,1),
+                     labels=c("0.00","0.50","0.80","0.95","0.99","1.00"))]
+rp_truth <- unique(RP[,.(scenario,true_value)])
+rp_limits <- range(c(-.25,1.08,RP$mean_ci_low,RP$mean_ci_high),finite=TRUE)
+pB <- ggplot(RP,aes(scenario,mean_estimate,fill=estimator,group=estimator))+
+  geom_col(position=position_dodge(width=.8),width=.72)+
+  geom_errorbar(aes(ymin=mean_ci_low,ymax=mean_ci_high),
+    position=position_dodge(width=.8),width=.16,linewidth=.65)+
+  geom_segment(data=rp_truth,aes(x=as.numeric(scenario)-.43,
+    xend=as.numeric(scenario)+.43,y=true_value,yend=true_value),
+    inherit.aes=FALSE,linetype="dashed",linewidth=.7,color="black")+
+  scale_fill_manual(values=c("Trivariate REML"=col_blue,
+    "Trivariate REML + bias correction"=col_green),drop=FALSE)+
+  scale_y_continuous(limits=rp_limits,breaks=seq(-.25,1,.25),
+    expand=expansion(mult=0))+
+  labs(x=expression(paste("True ",r[P])),
+       y=expression(paste("Mean estimated ",r[P])),fill=NULL)+bar_theme()
+pB <- main_panel_tag(pB,"c")
+FIG <- patchwork::wrap_plots(list(pA,pAge,pB),nrow=1,widths=c(1.1,1.1,1.15))
+ggsave(file.path(FIGURE_DIR,"Fig2.pdf"),FIG,width=15.5,height=5.2,device=grDevices::pdf,bg="white")
+ggsave(file.path(FIGURE_DIR,"Fig2.png"),FIG,width=15.5,height=5.2,dpi=400,bg="white")
+for (tag in c("a","b","c")) {
+  p <- switch(tag,a=pA,b=pAge,c=pB)
+  ggsave(file.path(FIGURE_DIR,paste0("Fig2",tag,".pdf")),p,
+         width=5.3,height=5.2,device=grDevices::pdf,bg="white")
+}
+fwrite(RP,file.path(TABLE_DIR,"Fig2c_rP_grouped_simulation_recovery.tsv"),sep="\t")
+
+A[,normalization_version:="legacy_adjusted_variance_ratio"]
 fwrite(A,file.path(TABLE_DIR,"Fig2a_PDV_simulation_recovery.tsv"),sep="\t")
 fwrite(Psum,file.path(TABLE_DIR,"Fig2a_bivariate_vs_trivariate_paired.tsv"),sep="\t")
-fwrite(B,file.path(TABLE_DIR,"Fig2b_rP_simulation_recovery.tsv"),sep="\t")
+fwrite(B,file.path(TABLE_DIR,"Fig2c_rP_simulation_recovery.tsv"),sep="\t")
 message("Figure 2 simulation validation written to ",file.path(FIGURE_DIR,"Fig2.pdf"))
+
+writeLines(c("a, Original PDV-estimator comparison under the recorded age-aware ratio normalization. These historical replicate summaries do not retain the bivariate/trivariate observed-scale variance components required for exact re-expression under the revised normalization. Panel b directly evaluates the revised age-aware normalization. Panel a has not been relabeled as a revised-normalization result.","The original settings and retained replicate counts are provided in Fig2a_PDV_simulation_recovery.tsv; retained counts can be below the planned 100 per setting because unavailable/nonfinite fits are not imputed."),file.path(TABLE_DIR,"Fig2a_normalization_review_note.txt"))

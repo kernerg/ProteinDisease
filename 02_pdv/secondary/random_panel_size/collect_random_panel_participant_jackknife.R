@@ -1,5 +1,5 @@
 suppressPackageStartupMessages({library(data.table);library(ggplot2);library(scales);library(patchwork)})
-a<-commandArgs(TRUE);source(a[1]);root<-file.path(PDV_SECONDARY_ROOT,'11_random_panel_participant_jackknife');m<-fread(file.path(root,'panel_manifest.tsv'));codes<-scan(DISEASE_LIST,what='',quiet=TRUE);codes<-codes[grepl('^[A-Z][0-9]{2}$',codes)]
+a<-commandArgs(TRUE);source(a[1]);root<-file.path(Sys.getenv('PD_RUN_ROOT'),'02_pdv/secondary/random_panel_size');m<-fread(file.path(root,'panel_manifest.tsv'));codes<-scan(DISEASE_LIST,what='',quiet=TRUE);codes<-codes[grepl('^[A-Z][0-9]{2}$',codes)]
 fs<-unlist(lapply(0:50,function(g)unlist(lapply(m$panel_id,function(p)file.path(root,sprintf('delete_%02d',g),paste0(p,'_',codes,'.tsv'))))))
 miss<-fs[!file.exists(fs)];if(length(miss)){fwrite(data.table(missing=miss),file.path(root,'missing_files.tsv'),sep='\t');stop('Missing ',length(miss),' panel fit files')}
 x<-rbindlist(lapply(fs,fread),fill=TRUE);fwrite(x[!(fit_ok%in%TRUE)|!is.finite(estimate)],file.path(root,'failures.tsv'),sep='\t');stopifnot(all(x$fit_ok),all(is.finite(x$estimate)))

@@ -8,7 +8,7 @@ failures="02_pdv/secondary/robustness/task_failures/${SLURM_ARRAY_JOB_ID}_${SLUR
 first=$((125+10*SLURM_ARRAY_TASK_ID))
 last=$((first+9))
 for ((j=first;j<=last && j<6375;j++)); do
-  if SLURM_ARRAY_TASK_ID=0 Rscript 02_pdv/secondary/robustness/fit.R full "$j"; then
+  if SLURM_ARRAY_TASK_ID=0 Rscript "${PD_EXPANDED_CODE_ROOT}/02_pdv/secondary/robustness/fit.R" full "$j"; then
     :
   else
     status=$?

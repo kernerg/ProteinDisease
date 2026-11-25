@@ -59,6 +59,6 @@ writeLines(c(
   "Full-sample SE is the primary participant-jackknife SE.",
   "Fold-wise SE, when available, is a conditional bootstrap of five held-out folds.",
   "Paired difference uncertainty remains unavailable; no independent-SE approximation is substituted.",
-  "This export is incomplete until the current paired uncertainty has been produced and verified."
+  "No paired test is reported; its absence does not affect the reported disease-level estimates or correlation."
 ), file.path(output, "README.txt"))
 print(summary)

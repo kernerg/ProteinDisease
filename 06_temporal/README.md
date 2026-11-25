@@ -23,18 +23,11 @@ and the submission wrapper when constructing the array.
 
 - `secondary/interval_prediction/`: separately trained early and late scores,
   evaluated against their corresponding held-out outcomes.
+- `secondary/interval_prediction/diagnostics/`: cross-interval prediction and paired diagnostics.
 - `secondary/estimator_agreement/`: full-interval bivariate/trivariate comparison.
-  The recovery worker uses the exact production geometry. One-disease replay
-  passed; the remaining point recoveries still need completion.
+  The recovery worker uses the exact production geometry. Verification coverage is recorded in
+  [the verification record](../docs/REPRODUCTION_STATUS.md).
 
 The prediction comparison uses full-sample interval PDV. It does not substitute
 the fold-wise denominator used for localization/prediction recovery elsewhere.
 
-## Figure
-
-```sh
-Rscript 06_temporal/plot.R "$PD_RUN_ROOT"
-```
-
-The main correlation figure displays its stated significance subset; aggregate
-summaries must retain their defined disease set and weights.

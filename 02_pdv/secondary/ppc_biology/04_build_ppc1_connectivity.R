@@ -1,0 +1,8 @@
+suppressPackageStartupMessages(library(data.table));args<-commandArgs(TRUE);if(length(args)!=1L)stop('Usage: Rscript ... annex_config.R')
+e<-new.env(parent=baseenv());sys.source(normalizePath(args[1]),envir=e);cfg<-as.list(e)
+if(!nzchar(Sys.getenv('SLURM_JOB_ID')))stop('Run on O2 compute node')
+xfile<-file.path(cfg$INPUT_BUILD_ROOT,'01_canonical_proteome','X_normalized_unresidualized.rds');X<-readRDS(xfile)
+outdir<-file.path(cfg$ANNEX_PPC_ROOT,'ppc1_biology_inputs');dir.create(outdir,recursive=TRUE,showWarnings=FALSE);out<-file.path(outdir,'ell2_normalized_unresidualized.tsv')
+if(file.exists(out))stop('Refusing to overwrite: ',out)
+R<-crossprod(X)/(nrow(X)-1);ell2<-colSums(R^2);fwrite(data.table(protein=colnames(X),ell2=ell2),out,sep='\t');rm(R);gc()
+fwrite(data.table(source=xfile,md5=unname(tools::md5sum(xfile)),N=nrow(X),P=ncol(X)),file.path(outdir,'connectivity_provenance.tsv'),sep='\t')

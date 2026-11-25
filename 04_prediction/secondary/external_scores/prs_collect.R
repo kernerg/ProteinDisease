@@ -65,6 +65,7 @@ contrasts <- rbindlist(lapply(comparisons, function(methods) {
 # Separate clinical-inclusive exports make their different calibration explicit.
 save_result <- function(table, name) fwrite(table, file.path(root, name), sep = "\t")
 save_result(disease, "disease_results.tsv")
+save_result(disease[method %in% c("PRS_Hybrid", "PRS_Sparse")], "residual_disease_results.tsv")
 save_result(weighted, "weighted_summary.tsv")
 save_result(weighted_bootstrap, "weighted_bootstrap.tsv.gz")
 save_result(contrasts, "paired_weighted_contrasts.tsv")

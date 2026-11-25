@@ -1,0 +1,15 @@
+Figure	Title	Panels	PDF	Design note
+1	Simulation diagnostics for proteomic disease variance and cross-interval correlation	a-d	SuppFig01_simulation_diagnostics.pdf	See legend for design and uncertainty
+2	Cumulative contributions of proteomic axes after excluding PPC1	a	SuppFig02_PPC_cumulative.pdf	See legend for design and uncertainty
+3	Measured and genetic correlates of the leading proteomic axes	a-i	SuppFig03_PPC_biology.pdf	See legend for design and uncertainty
+4	Robustness of PDV estimation to modeling and inference choices	a-g	SuppFig04_statistical_robustness.pdf	See legend for design and uncertainty
+5	Clinical and environmental information associated with proteomic disease variance	a-e	SuppFig05_clinical_environmental_adjustment.pdf	See legend for design and uncertainty
+6	Sensitivity of PDV to survival requirements and protein coverage	a-c	SuppFig06_cohort_and_protein_coverage.pdf	Panel c uses earlier non-medication covariates
+7	Validation and uncertainty of proteomic localization estimates	a-d	SuppFig07_localization_validation.pdf	See legend for design and uncertainty
+8	Effects of medication adjustment on protein rankings and localization	a-d	SuppFig08_medication_and_localization.pdf	Panel c is the retained individual-drug sensitivity
+9	Localization using BLUP and global elastic-net protein rankings	a-c	SuppFig09_alternative_rankings.pdf	See legend for design and uncertainty
+10	Prediction sensitivities and comparisons with sparse protein models	a-e	SuppFig10_prediction_sensitivities.pdf	Panel d omits medication and age2; panel e has50/75/100% only
+11	Combining proteomic predictors with external polygenic risk scores	a-c	SuppFig11_PRS_combinations.pdf	See legend for design and uncertainty
+12	Transportability of proteomic scores across populations	a-b	SuppFig12_cross_population_prediction.pdf	See legend for design and uncertainty
+13	Validation of covariance-moment variance-component estimation	a-f	SuppFig13_moment_validation.pdf	Panels c-f retain the earlier covariate design
+14	Prediction and proteomic disease variance across incident intervals	a-d	SuppFig14_temporal_prediction.pdf	See legend for design and uncertainty

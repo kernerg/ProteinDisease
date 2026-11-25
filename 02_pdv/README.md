@@ -36,13 +36,3 @@ deletion specified through `PPC_REPLICATE`; its collector requires all records.
 These directories are under `secondary/`. Their README or script header gives
 the required inputs and order. Keep earlier-design sensitivities labeled.
 
-## Figure
-
-After collecting PDV and PPC results:
-
-```sh
-Rscript 02_pdv/plot.R "$PD_RUN_ROOT"
-```
-
-Outputs are under `02_pdv/` and `figures/` in Results. The main PDV estimand
-uses residual liability; see [analysis conventions](../docs/PREDICTION_SCALES.md).

@@ -8,14 +8,14 @@ P<-Sys.getenv('PROTEINDISEASE_PAPER_PACKAGE_ROOT');source(file.path(P,'config.R'
 source(file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'), '01_simulations/shared/simulation_helpers.R'))
 source(file.path(P,'core/model/lowrank_multivariate_reml.R'));source(file.path(P,'core/model/unbounded_lowrank_reml.R'));source(file.path(P,'core/model/bivariate_unbounded_lowrank_reml_feature_blup.R'))
 source(file.path(P,'workflow/legacy/fresh_build/01_simulation_functions.R'));source(file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'), '03_localization/primary/localization_curve.R'))
-root<-file.path(RESULTS_ROOT,'Localization','secondary','04_simulation_validation_v2');cache<-file.path(INTERMEDIATE_DATA_ROOT,'simulation','localization_validation','G_FULL_5fold_seed20261010')
+root<-file.path(Sys.getenv('PD_RUN_ROOT'),'01_simulations/secondary/localization_validation');cache<-file.path(Sys.getenv('PD_RUN_ROOT'),'shared/intermediates/localization_validation/G_FULL_5fold_seed20261010')
 dir.create(root,recursive=TRUE,showWarnings=FALSE)
 if(a[1]=='design'){
  sc<-CJ(pdv_true=c(.05,.2),n_causal=c(20L,200L,1000L));sc[,`:=`(scenario_id=sprintf('LOC_%02d',seq_len(.N)),K0=.05,gamma=.04,N=30000L,P=1000L)]
  tasks<-sc[rep(seq_len(.N),each=100L)];tasks[,replicate_id:=rep(1:100,nrow(sc))];tasks[,`:=`(task_id=seq_len(.N),seed=20261010L+seq_len(.N)*13L)]
  fwrite(sc,file.path(root,'scenario_manifest.tsv'),sep='\t');fwrite(tasks,file.path(root,'replicate_manifest.tsv'),sep='\t');quit(save='no')
 }
-g<-readRDS(file.path(SIMULATION_PDV_RP_GEOMETRY_ROOT,'G_FULL.rds'));set.seed(20261010L);fold<-sample(rep(1:5,length.out=g$N))
+g<-readRDS(file.path(Sys.getenv('PD_RUN_ROOT'),'01_simulations/shared/geometries/G_FULL.rds'));set.seed(20261010L);fold<-sample(rep(1:5,length.out=g$N))
 if(a[1]=='geometry'){
  if(file.exists(file.path(cache,'COMPLETE')))quit(save='no')
  dir.create(cache,recursive=TRUE,showWarnings=FALSE)

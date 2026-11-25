@@ -45,6 +45,20 @@ case "$stage" in
   protein-geometry-cache) script=shared/build_protein_geometries.R ;;
   temporal-fit) script=06_temporal/primary/temporal.R ;;
   temporal-collect) script=06_temporal/primary/temporal_collect.R ;;
+  cz-refit-prepare) script=04_prediction/secondary/refitted_CZ_panels/prepare.R ;;
+  cz-refit-fit) script=04_prediction/secondary/refitted_CZ_panels/fit.R ;;
+  cz-refit-collect) script=04_prediction/secondary/refitted_CZ_panels/collect.R ;;
+  hybrid-recalibrate-fit) script=04_prediction/secondary/recalibrated_hybrid/fit.R ;;
+  hybrid-recalibrate-collect) script=04_prediction/secondary/recalibrated_hybrid/collect.R ;;
+  fe-only-fit) script=04_prediction/secondary/leading_FE_vs_remaining_proteome/fit.R ;;
+  fe-only-collect) script=04_prediction/secondary/leading_FE_vs_remaining_proteome/collect.R ;;
+  interval-diagnostics) script=06_temporal/secondary/interval_prediction/diagnostics/evaluate.R ;;
+  interval-diagnostics-collect) script=06_temporal/secondary/interval_prediction/diagnostics/collect.R ;;
+  moment-validation-fit) script=05_cross_modality/secondary/gaussian_validation/fit.R ;;
+  moment-validation-collect) script=05_cross_modality/secondary/gaussian_validation/collect.R ;;
+  bpr-weights) script=02_pdv/secondary/biological_proportion/prepare_weights.R ;;
+  bpr-fit) script=02_pdv/secondary/biological_proportion/fit.R ;;
+  bpr-collect) script=02_pdv/secondary/biological_proportion/collect.R ;;
   *) printf 'Unknown stage: %s\n' "$stage" >&2; exit 2 ;;
 esac
 exec Rscript "$code_root/$script" "$@"

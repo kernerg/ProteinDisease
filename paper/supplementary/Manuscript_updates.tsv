@@ -1,0 +1,22 @@
+Location	Current citation or wording	Final citation or wording	Reason
+Prediction sensitivities paragraph	Supplementary Figs. XX–XX	Supplementary Fig.10d–e	Both panels are consolidated with the other prediction sensitivities.
+Published/refitted CZ and FE-only comparison	Fig.4c and Supplementary Table2	Add Supplementary Fig.10c	One common26-disease display now shows the published, refitted, FE-only and recalibrated comparisons.
+PDV statistical robustness	Supplementary Fig.4	Supplementary Fig.4a–g	Covariate-design panels moved to5; analytical/jackknife SE comparison is4e–f.
+Covariate-adjustment examples	Supplementary Fig.5	Supplementary Fig.5a–b	These are the old robustness covariate panels, now grouped with clinical/environmental analyses.
+Primary CPDV and expanded environment	Supplementary Fig.5	Supplementary Fig.5c–d	Matched122-disease, common-weight comparisons; point estimates only.
+HbA1c and eGFR sensitivity	Supplementary Fig.5	Supplementary Fig.5e	Linear and spline results use complete cases and model-based total-liability normalization.
+Survivor restriction	Supplementary Fig.6	Supplementary Fig.6a–b	Paired current results with common ten-year-survivor disease weights.
+Random protein panel coverage	Supplementary Fig.6	Supplementary Fig.6c	Retained non-medication-covariate design; identify that design in the Results.
+PPC physiology and laboratory factors	Supplementary Fig.3	Supplementary Fig.3a–g	Seven-block analysis and re-ranked individual-variable scan; no starred/incomparable laboratory row.
+PPC1 pQTL hubs and residual profiles	Supplementary Fig.3	Supplementary Fig.3h–i	New panels support the25/11-hub counts and residual-profile correlation.
+Alternative rankings	Supplementary Fig.9	Supplementary Fig.9a–c	Completed118-disease matched analysis. Global-enet minus BLUP P50=34.9±54.1proteins,p=.52; recovery-curve area difference=-.0241±.0074,p=.0011.
+Method-of-moments validation	Supplementary Fig.13	Supplementary Fig.13a–f	Keep numbering13; qualify real-data panels as retained earlier-design controls, not a current-design replay.
+Temporal prediction	Supplementary Fig.14	Supplementary Fig.14a–d	Keep numbering14; add cross-interval evaluation in paneld.
+Temporal opening bivariate/trivariate agreement	Supplementary Fig.1	Supplementary Fig.1b ONLY for simulation agreement	Full empirical125-disease comparison is incomplete. Do not present the two-disease recovery pilot as complete.
+Temporal training description	We trained separate BLUP+FE predictors	We constructed early- and late-targeted BLUP+FE scores from joint trivariate training fits	Both interval outcomes inform the joint fits; separate targeted scores do not mean disjoint training cohorts.
+Training-size description	25%,50% and75% of original training size	50% and75% of original training size, compared with full size	No complete25% condition is included.
+Medication-free prediction description	Without adjustment for disease-specific medication use	Using the non-medication covariate design, which also omitted age squared	The change from the primary design does not isolate medication alone.
+PPC Methods	Six groups	Seven groups, adding laboratory factors	Joint block uniqueR2 and individual partialR2 are distinct. Current seven-block complete-caseN=37099 from natural-PPCN=43738.
+Clinical/environmental sensitivity numbering	Sixth, we assessed baseline clinical biomarkers	Fourth, we assessed baseline clinical biomarkers	This is the fourth item within the newly grouped clinical/environmental paragraph.
+PRS+CZ residual prediction mean	12±1.0%	12.5±1.0% (or13±1.0% if rounding to integers)	Saved weighted estimate=.1253042221; paired BLUP+FE mean=.1889633103.
+Clinical+PRS baseline mean	42±1.6%	41.5±1.6%	The saved weighted estimate is41.4816%; use one decimal to avoid double-rounding to42.

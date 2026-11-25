@@ -93,6 +93,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results_root", type=Path)
     parser.add_argument("output_directory", type=Path)
+    parser.add_argument("--submission", action="store_true", help="Use the current submission worksheet list")
     parser.add_argument("--allow-incomplete", action="store_true",
                         help="Create a review export that explicitly lists missing analyses")
     arguments = parser.parse_args()
@@ -105,6 +106,13 @@ def main():
     plan_path = Path(__file__).with_name("results_sources.tsv")
     with plan_path.open(newline="", encoding="utf-8") as handle:
         plan = list(csv.DictReader(handle, delimiter="\t"))
+    if arguments.submission:
+        wanted = Path(__file__).with_name("submission_table2_sheets.txt").read_text().splitlines()
+        by_name = {row["sheet"]: row for row in plan}
+        absent = set(wanted) - set(by_name)
+        if absent:
+            raise ValueError("Unmapped submission worksheets: " + ", ".join(sorted(absent)))
+        plan = [by_name[name] for name in wanted]
     names = [row["sheet"] for row in plan]
     if len(set(name.lower() for name in names)) != len(names):
         raise ValueError("Worksheet names must be unique")

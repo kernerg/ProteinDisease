@@ -103,44 +103,6 @@ Figure 3 also requires the principal-component results described in the
 [PDV guide](02_pdv/). Plotting reports missing inputs rather than substituting
 results from another analysis.
 
-## Figures and tables
-
-Each section has a `plot.R` entry point. Localization and prediction share
-Figure 4, so their plotting entry points draw the same combined figure.
-For example:
-
-```sh
-Rscript 04_prediction/plot.R "$PD_RUN_ROOT"
-```
-
-To redraw existing aggregate plotting tables without preparing them again,
-add `--prepared`. This option assumes those tables match the intended analysis.
-
-The [figure guide](docs/FIGURES.md) maps main and supplementary figures to
-scripts. The [table guide](tables/) describes the numerical exports and Excel
-workbooks. You can also draw selected figures directly:
-
-```sh
-python3 tools/render_figures.py "$PD_RUN_ROOT" --render-available \
-  --only "Figure 3" "Supplementary Figure 2"
-```
-
-Outputs stay in Results, organized by paper section. Model fitting and plotting
-are separate, so completed fits can be reused.
-
-## Reproduction notes
-
-The repository includes the current analysis scripts, but complete reproduction
-from SourceData has not yet been verified for every branch. Outstanding checks
-are stated in [reproduction notes](docs/REPRODUCIBILITY.md), including the
-full-interval temporal comparison and cross-modality geometry replay. Some
-supporting figures retain the earlier covariate design and are labeled as such.
-
-PDV and covariate-adjusted protein prediction use the **residual liability
-scale**. Predictions including clinical covariates use the **total liability
-scale**. See [prediction scales](docs/PREDICTION_SCALES.md) and
-[across-disease summaries](docs/ACROSS_DISEASE_AVERAGING.md) before comparing them.
-
 ## Reference
 
 Please cite the accompanying manuscript when using these analyses.

@@ -4,12 +4,15 @@
 suppressPackageStartupMessages({library(data.table);library(ggplot2)})
 source(file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'), 'shared/marginal_interval_prediction.R'))
 args <- commandArgs(trailingOnly=TRUE)
-if(!length(args)%in%c(4L,5L))stop('Usage: collect.R analysis_bundle.rds original_clinical_root current_Fig4c.tsv output_root [complete_sizes_only]')
+if(!length(args)%in%c(4L,5L))stop('Usage: collect.R analysis_bundle.rds original_clinical_root current_Fig4c.tsv output_root [all_sizes|complete_sizes_only|reported_sizes]')
 a <- readRDS(args[1]);clinical <- args[2];reference <- fread(args[3]);root <- args[4]
 codes <- sort(reference$code);methods <- c('baseline','baseline_HYBRID','baseline_sparse')
 stopifnot(length(codes)==26L,!anyDuplicated(codes),setequal(a$group,1:50))
 fractions <- c(.25,.5,.75,1)
-partial <- length(args)==5L && args[5]=='complete_sizes_only'
+mode <- if(length(args)==5L)args[5]else'all_sizes'
+stopifnot(mode %in% c('all_sizes','complete_sizes_only','reported_sizes'))
+partial <- mode=='complete_sizes_only'
+if(mode=='reported_sizes')fractions<-c(.5,.75,1)
 if(partial)fractions<-c(fractions[fractions<1][vapply(fractions[fractions<1],function(f)all(file.exists(file.path(root,sprintf('fraction_%02d',round(f*100)),codes,'COMPLETE'))),logical(1))],1)
 stopifnot(length(fractions)>1L)
 rows <- list()
@@ -73,6 +76,6 @@ writeLines(c('All training sizes use the same 26 diseases, held-out participants
  'Conditional uncertainty excludes variation between independently sampled training sets.',
  'Full-training values reuse Figure 4c and must reproduce it to 1e-10.',
  'These curves assess observed-sample learning; no exact infinite-sample prediction estimate is inferred.'),file.path(summary_root,'COLLECTION_PROVENANCE.txt'))
-if(!partial)writeLines('All 78 downsampled fits and original full-training references complete',file.path(root,'COMPLETE'))
+if(!partial)writeLines(paste(length(codes)*(length(fractions)-1),'downsampled fits and original full-training references complete'),file.path(root,'COMPLETE'))
 if(partial)writeLines(paste('Review only: complete training fractions',paste(fractions,collapse=',')),file.path(summary_root,'PARTIAL_REVIEW'))
 print(summary)

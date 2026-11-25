@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 suppressPackageStartupMessages(library(data.table))
 a<-commandArgs(TRUE);stopifnot(length(a)==3L);config<-normalizePath(a[1]);code<-a[2];outroot<-a[3]
-e<-new.env(parent=baseenv());sys.source(config,e);cfg<-as.list(e);root<-cfg$PACKAGE_ROOT;here<-file.path(root,'paper/04_prediction/primary')
+e<-new.env(parent=baseenv());sys.source(config,e);cfg<-as.list(e);root<-cfg$PACKAGE_ROOT;here<-file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'),'04_prediction/primary')
 for(f in c('lowrank_multivariate_reml.R','unbounded_lowrank_reml.R','bivariate_unbounded_lowrank_reml_feature_blup.R'))source(file.path(root,'core/model',f))
 source(file.path(root,'paper/04_prediction/prediction_metrics.R'))
 source(file.path(here,'hybrid_topK_fixed_remainder_bivariate_unbounded_lowrank_reml_engine.R'))

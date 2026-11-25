@@ -1,65 +1,38 @@
-# Main and supplementary tables
+# Tables
 
-Tables read the same numerical results as the figures. They do not fit models
-or substitute older estimates when a current result is missing. All generated
-files stay under the analyst's results directory.
+All four submission workbooks are generated from numerical results, not an
+older Excel workbook. They use plain cells and put the table number and title
+in the first row. Individual participant records are not exported.
 
-## Table 1: consistently leading proteins
-
-Run the `stable-proteins` and `quantify-leading-proteins` stages, then use
-`main/build_table01.R` to join those results to the reviewed annotations.
-Annotations are matched to the exact disease–protein pair.
-
-## Supplementary Table 1: study data
-
-After preparing the aligned analysis bundle, run:
+After the analysis collectors finish, configure SourceData/results as in the
+main README and run, in a compute allocation:
 
 ```sh
-Rscript tables/supplementary/describe_cohort.R "$PD_RUN_ROOT" /path/to/disease_labels.tsv
+bash tables/build_submission.sh submission
 ```
 
-The disease-label file has `code` and `disease` columns. This produces counts
-for all 125 diseases and baseline covariate distributions among early and late
-incident cases. It distinguishes unique people from disease-event totals.
-Participant-exclusion, input-dictionary and medication-screening sheets still
-need their upstream outputs added; this is not yet the whole workbook.
+Use a new release label when rebuilding (for example `submission_v2`); previous
+numerical exports and workbooks are preserved. Outputs are under
+`results/tables/submission/`, with checksums in `table_export_receipt.json`.
+Missing or malformed numerical sources stop submission export.
 
-## Supplementary Table 2: numerical analysis results
+- **Table 1:** five-fold leader stability, current single-protein prediction,
+  full-proteome prediction and PDV, joined to reviewed pair-specific evidence.
+- **Supplementary Table 1:** twelve cohort, disease, medication and covariate
+  worksheets. Producers in `supplementary/cohort_details/` regenerate the
+  summaries and screens from the prepared cohort, outcomes, raw telomere field
+  and private clinical/formulation reference review supplied in SourceData.
+  The clinical review itself is an author-curated input, not inferred by code.
+- **Supplementary Table 2:** every current submission worksheet is listed in
+  `supplementary/submission_table2_sheets.txt`. The broader source registry
+  also retains additional diagnostic sheets. Column units, liability scales
+  and uncertainty follow the corresponding analysis collector. BPR point
+  estimates are included without invented SEs.
+- **Supplementary Table 3:** full-sample and held-out-fold PDV, their respective
+  participant-jackknife/fold-bootstrap SEs, and their unweighted correlation.
+  No paired difference test is reported; its uncertainty is not obtained by
+  adding unrelated SEs.
 
-```sh
-python3 tables/supplementary/collect_results.py "$PD_RUN_ROOT" \
-  "$PD_RUN_ROOT/tables/supplementary/table2/numerical"
-```
-
-`results_sources.tsv` lists each worksheet, its input and its producer.
-The collector checks all entries and stops if results are missing or invalid.
-For an explicitly incomplete review export, add `--allow-incomplete`.
-Every export has an index recording available and missing analyses. Use a
-new output directory for each export so an old worksheet cannot linger.
-
-## Supplementary Table 3: full-sample versus fold-wise PDV
-
-Prepare the Figure 4 inputs, then run:
-
-```sh
-Rscript tables/supplementary/compare_pdv.R "$PD_RUN_ROOT" /path/to/disease_labels.tsv
-```
-
-The current point estimates and full-sample SEs are available. Current
-fold-wise and paired-difference uncertainty remain missing and are labeled
-accordingly; the earlier design's uncertainty is not substituted.
-
-These steps produce plain numerical TSVs for workbook assembly. Spreadsheet
-formatting/export and several upstream mappings remain to be completed.
-
-## Environmental sensitivity numerical sheets
-
-The worksheet plan now includes imputed baseline CPDV, environmental liability
-shares, the four matched PDV designs, imputation counts, numerical stability,
-separation flags and validation results. Producers are under
-`02_pdv/secondary/smoking_alcohol_imputed/` and
-`02_pdv/secondary/environment_imputed/`. These are point-estimate analyses.
-The disease-comparison table retains all125 diagnoses; the mean tables also
-include a matched without-separation sensitivity. Flagged CPDV results must not
-be presented as fully identified estimates or silently substituted into the
-primary manuscript. The source map records this limitation for every sheet.
+For a diagnostic inventory only, run `supplementary/collect_results.py` with
+`--allow-incomplete` in a new output directory. That option creates a review
+collection and must not be used to label incomplete workbooks as final.

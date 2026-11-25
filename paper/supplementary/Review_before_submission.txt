@@ -1,0 +1,51 @@
+REVIEW BEFORE SUBMISSION
+
+The fourteen figures and fourteen-page legend document have been regenerated.
+No figure placeholder remains. These scientific qualifications are explicit:
+
+1. Figure6c retains the random-panel sensitivity with the earlier non-medication
+   covariates. Figure8c retains the individual-drug sensitivity, which is not
+   the pooled primary medication design. Figure13c–f retain the previous
+   covariate-design implementation controls. Their legends and, where helpful,
+   plot subtitles identify these designs. Do not describe these as current-design
+   refits. A current-design numerical validation of the joint modality pipeline
+   has not been independently completed in this task.
+
+2. The full125-disease empirical bivariate–trivariate0–10-year PDV comparison
+   remains incomplete. Two saved disease fits are insufficient to replace it.
+   They were not plotted as a complete comparison. Figure1b is the completed
+   SIMULATION comparison. If the main text intends an empirical claim, complete
+   the remaining recovery analysis or change the sentence to refer explicitly
+   to simulation agreement. No existing fitted results were discarded.
+
+3. The medication-free prediction design in Figure10d omits age squared as
+   well as targeted-medication indicators. Its difference from the primary
+   comparison does not isolate medication adjustment alone.
+
+4. The25%-training condition remains incomplete and is not plotted. The user
+   previously requested no retry of its six failed fits. Figure10e uses the
+   complete50%,75%,100% conditions and identical26 diseases.
+
+5. The new PPC laboratory-block analysis uses the original natural-PPC
+   characterization cohort, with37099 common complete cases across seven
+   blocks. Main PDV/prediction analyses still use31082 participants. Update
+   the PPC Methods from six to seven groups and describe the pQTL-hub panels.
+
+6. Clinical-inclusive prediction is on the TOTAL liability scale; protein-only,
+   PRS+protein adjusted-score and temporal prediction panels use the RESIDUAL
+   liability scale. These metrics are explicitly distinguished in the legends.
+
+7. The text's PRS+CZ residual-liability mean is12.5304%, so use12.5% or13% if
+   rounding consistently; it is paired with18.8963% for PRS+BLUP+FE. The clinical+PRS-alone mean is41.4816%, so41.5% is preferable to42%.
+
+8. The temporal diagnostics reproduce every original diagonal estimate over
+   all114 diseases and51 full/deletion samples. Transfer results do not fully
+   identify the cause of the modest later-interval prediction decrease.
+
+9. The BPR Supplementary Note XX is separate from this figure-legend document
+   and still requires its own finalized description and numbering.
+
+No new scientific model fits were submitted for this assembly. Aggregate input
+checks passed, all fourteen renderers ran successfully, and the Word document
+was rendered and visually reviewed. This does not certify complete raw-SourceData
+replay of the entire paper pipeline.

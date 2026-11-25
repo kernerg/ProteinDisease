@@ -1,20 +1,10 @@
-# Local sessions and temporary files
 .DS_Store
 .Rhistory
 .RData
 .Rproj.user/
 __pycache__/
-*.pyc
-*.log
-
-# Controlled study data and generated outputs
-/SourceData/
-/data/
-/inputs/
-/results/
-/private/
-*.rds
 *.Rds
+*.rds
 *.rda
 *.rdata
 *.bed
@@ -24,13 +14,22 @@ __pycache__/
 *.pgen
 *.psam
 *.pvar
+*.log
 *.csv
 *.tsv
 *.pdf
 *.png
-
-# Small, non-participant metadata required by the code
-!figures/metadata/highlight_diseases.tsv
-!figures/figure_index.tsv
-!tables/supplementary/results_sources.tsv
-!tables/main/leading_protein_annotations.csv
+!docs/*.tsv
+/data/
+/inputs/
+/results/
+/private/
+/renv/library/
+# Public code metadata and reviewed aggregate annotations must be versioned.
+!paper/*.tsv
+!paper/supplementary/*.tsv
+!tables/*.tsv
+!tables/supplementary/*.tsv
+!tables/supplementary/cohort_details/*.tsv
+!tables/main/*.csv
+!figures/metadata/*.tsv

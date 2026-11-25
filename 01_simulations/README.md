@@ -30,12 +30,3 @@ For simulations alone, the configured SourceData directory may be empty.
 - `secondary/model_comparison/`: alternative covariance estimators.
 - `secondary/diagnostics/`: uncertainty and supporting simulation summaries.
 
-## Figure
-
-Figure 2 uses the primary simulation summaries and age-calibration sensitivity:
-
-```sh
-Rscript 01_simulations/plot.R "$PD_RUN_ROOT"
-```
-
-See [the figure guide](../docs/FIGURES.md) for supplementary panels.

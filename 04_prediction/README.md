@@ -31,6 +31,9 @@ used in primary PDV adjustment.
 - `cross_ancestry/`: transport of frozen predictors to other populations.
 - `no_targeted_medication/`: archived sensitivity; its baseline also omits age².
 - `training_size/`: smaller training sets with the same held-out participants.
+- `refitted_CZ_panels/`: refit the same CZ proteins within training folds.
+- `recalibrated_hybrid/`: training-only recalibration of BLUP+FE.
+- `leading_FE_vs_remaining_proteome/`: selected-protein prediction without the random proteomic tail.
 - `auc/`: observed-scale discrimination.
 - `fold_recovery_uncertainty/`: recovery relative to fold-wise PDV.
 
@@ -38,10 +41,3 @@ Clinical-inclusive prediction uses total liability. Adjusted protein-only
 prediction uses residual liability. Do not interpret a total prediction R² as
 recovery of protein-only PDV. See [prediction scales](../docs/PREDICTION_SCALES.md).
 
-## Figure
-
-```sh
-Rscript 04_prediction/plot.R "$PD_RUN_ROOT"
-```
-
-This draws the combined Figure 4 after localization and clinical inputs are ready.

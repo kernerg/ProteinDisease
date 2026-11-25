@@ -2,12 +2,12 @@
 suppressPackageStartupMessages(library(data.table))
 a<-commandArgs(TRUE);stopifnot(length(a)>=2);source(a[1]);P<-PACKAGE_ROOT
 for(n in c('lowrank_multivariate_reml.R','unbounded_lowrank_reml.R'))source(file.path(P,'core/model',n))
-root<-file.path(PDV_SECONDARY_ROOT,'11_random_panel_participant_jackknife')
-cache<-file.path(INTERMEDIATE_DATA_ROOT,'secondary/random_protein_panels/unbounded_participant_jackknife_50groups_seed20261007_v1')
+root<-file.path(Sys.getenv('PD_RUN_ROOT'),'02_pdv/secondary/random_panel_size')
+cache<-file.path(Sys.getenv('PD_RUN_ROOT'),'shared/intermediates/random_panel_size')
 base<-file.path(INTERMEDIATE_DATA_ROOT,'pdv/bivariate_unbounded_lowrank_reml_group_jackknife/50groups_seed20261007')
 atomic<-function(x,p){tmp<-paste0(p,'.tmp.',Sys.getpid());saveRDS(x,tmp,compress=FALSE);stopifnot(file.rename(tmp,p))}
 if(a[2]=='prepare'){
- for(n in c('collect_random_panel_participant_jackknife.R','check_random_panel_jackknife_pilot.R'))invisible(parse(file=file.path(P,'paper/02_PDV/secondary',n)))
+ for(n in c('collect_random_panel_participant_jackknife.R','check_random_panel_jackknife_pilot.R'))invisible(parse(file=file.path(Sys.getenv('PD_EXPANDED_CODE_ROOT'),'02_pdv/secondary/random_panel_size',n)))
  dir.create(root,recursive=TRUE,showWarnings=FALSE);dir.create(cache,recursive=TRUE,showWarnings=FALSE)
  if(file.exists(file.path(cache,'PREPARED')))quit(save='no')
  f<-readRDS(file.path(base,'frozen.rds'));cal<-readRDS(file.path(base,'calibration_v2/inputs.rds'))
@@ -39,7 +39,7 @@ if(a[2]=='geometry'){
  }
  atomic(list(replicate=id,panels=panels,Ycross=YY,codes=f$codes,n_incident=counts,N=sum(keep)),gf);quit(save='no')
 }
-stopifnot(a[2]=='fit');g<-readRDS(gf);reg<-fread(file.path(LIABILITY_TRANSFORM_SENSITIVITY_ROOT,'participant_jackknife/scale_registry.tsv'))[replicate==id & interval==PRIMARY_INTERVAL];m<-fread(file.path(root,'panel_manifest.tsv'))
+stopifnot(a[2]=='fit');g<-readRDS(gf);reg<-fread(file.path(Sys.getenv('PD_SOURCE_ROOT'),'intermediate/secondary/random_protein_panels/scale_registry.tsv'))[replicate==id & interval==PRIMARY_INTERVAL];m<-fread(file.path(root,'panel_manifest.tsv'))
 codes<-if(length(a)>3)a[4]else g$codes
 od<-file.path(root,sprintf('delete_%02d',id));dir.create(od,recursive=TRUE,showWarnings=FALSE)
 for(cc in codes){i<-match(cc,g$codes);stopifnot(!is.na(i));jj<-c(2*i-1,2*i);ss<-reg[code==cc];stopifnot(nrow(ss)==3,all(ss$scale_valid))
