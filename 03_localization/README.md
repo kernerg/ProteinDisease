@@ -21,16 +21,9 @@ bash shared/folds/run.sh localization
 bash tools/run_stage.sh localization-collect
 ```
 
-Run these on compute nodes after preparing the Results working directory.
-The cache and fit commands must use matching participants and covariates.
-
 ## Secondary analyses
 
 - `secondary/alternative_ranking/`: global elastic-net versus BLUP ranking,
   with training-only tuning and the same held-out evaluation.
 - `secondary/medication_sensitivity/`: earlier/current ranking transitions.
-
-Nonpositive training variance makes the specified elastic-net penalty
-undefined. Invalid primary-reference fits and other exclusions are recorded;
-comparisons use the same eligible diseases and weights for both methods.
 
