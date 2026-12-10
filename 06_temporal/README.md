@@ -16,8 +16,7 @@ bash tools/run_stage.sh temporal-fit full
 bash tools/run_stage.sh temporal-collect
 ```
 
-The fit worker uses `SLURM_ARRAY_TASK_ID` to select its chunk. Follow its header
-and the submission wrapper when constructing the array.
+The fit worker uses `SLURM_ARRAY_TASK_ID` to select its chunk.
 
 ## Secondary analyses
 
@@ -25,9 +24,4 @@ and the submission wrapper when constructing the array.
   evaluated against their corresponding held-out outcomes.
 - `secondary/interval_prediction/diagnostics/`: cross-interval prediction and paired diagnostics.
 - `secondary/estimator_agreement/`: full-interval bivariate/trivariate comparison.
-  The recovery worker uses the exact production geometry. Verification coverage is recorded in
-  [the verification record](../docs/REPRODUCTION_STATUS.md).
-
-The prediction comparison uses full-sample interval PDV. It does not substitute
-the fold-wise denominator used for localization/prediction recovery elsewhere.
 
