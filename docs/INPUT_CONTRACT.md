@@ -1,4 +1,4 @@
-# Private input contract
+# Input
 
 Use an approved UK Biobank environment. The repository contains no participant records, fitted objects, genotype files or project data exports.
 
