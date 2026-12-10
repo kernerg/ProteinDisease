@@ -8,6 +8,9 @@ disease, how that information is distributed across proteins, how much overlaps
 with other measurements, and how it persists over time. The analyses use
 31,082 UK Biobank participants, 2,923 proteins and 125 diseases.
 
+This release accompanies the submitted manuscript. The `submitted-manuscript`
+tag identifies its code snapshot.
+
 ## Requirements
 
 The analyses were developed with **R 4.4.2** and **Python 3**. Common R packages
