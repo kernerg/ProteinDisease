@@ -19,19 +19,15 @@ bash tools/run_stage.sh joint-fit 0 E11
 bash tools/run_stage.sh joint-collect
 ```
 
-The SourceData adapter reads the pinned metabolomic/protein axes, standardized
-history matrix and SNP GRM. It retains the production feature directions and
-matched-cohort deletion seed. The matched geometry was rebuilt from SourceData and an E11 replay reproduced
-all 18 components; see the [verification record](../docs/REPRODUCTION_STATUS.md).
+The SourceData adapter reads the metabolomic/protein axes, standardized
+history matrix and SNP GRM.
 
 Disease-history exclusions and removal of overlapping targeted-medication
-indicators are disease-specific. Keep all modalities in the same residual
-space and retain shared deletions for uncertainty and retention summaries.
+indicators are disease-specific.
 
 ## Secondary analyses
 
 `secondary/binary_validation/`, `secondary/gaussian_validation/` and
 `secondary/prior_design_controls/` assess
-the moment estimator. Retained empirical validation uses the earlier design
-and must not be labeled as a current-design rerun.
+the moment estimator.
 
