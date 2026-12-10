@@ -17,11 +17,8 @@ Rscript 01_simulations/primary/pdv_rp_validation/01_build_geometry.R \
   01_simulations/config.R smoke 1
 ```
 
-The design writes a replicate manifest; `02_run_one_replicate.R` takes the
-configuration, design name and manifest task index. Use the submission scripts
-for arrays, then `04_collect_results.R` to collect completed replicates. Shared
-protein geometries are generated once and reused across outcome replicates.
-For simulations alone, the configured SourceData directory may be empty.
+`02_run_one_replicate.R` takes the configuration, design name and manifest task
+index.
 
 ## Secondary analyses
 
