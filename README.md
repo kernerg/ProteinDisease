@@ -8,8 +8,7 @@ disease, how that information is distributed across proteins, how much overlaps
 with other measurements, and how it persists over time. The analyses use
 31,082 UK Biobank participants, 2,923 proteins and 125 diseases.
 
-This release accompanies the submitted manuscript. The `submitted-manuscript`
-tag identifies its code snapshot.
+This release accompanies the submitted manuscript.
 
 ## Requirements
 
@@ -17,14 +16,7 @@ The analyses were developed with **R 4.4.2** and **Python 3**. Common R packages
 are `data.table`, `Matrix`, `ggplot2`, `patchwork` and `scales`. Specific analyses
 also use `glmnet`, `RSpectra`, `Rcpp` and `ukbnmr`. Genotype preparation requires
 PLINK 2 and GCTA. Large fits and resampling analyses should run on a compute
-cluster; submission examples use SLURM.
-
-Install the R packages needed for your analyses, for example:
-
-```r
-install.packages(c("data.table", "Matrix", "ggplot2", "patchwork", "scales",
-                   "glmnet", "RSpectra", "Rcpp"))
-```
+cluster.
 
 ## Data
 
@@ -33,14 +25,14 @@ authorized access to the study inputs: protein measurements, cumulative disease
 statuses, covariates, medication indicators, resampling assignments and the
 additional inputs for genetic, metabolomic and cross-population analyses.
 
-Keep three locations separate:
+Locations:
 
 - This repository contains code and small, non-participant metadata.
 - **SourceData** contains authorized inputs and prepared study data.
 - **Results** receives every generated file, including fits, resamples,
   summaries, figures and tables.
 
-See [the input formats](docs/INPUT_CONTRACT.md) for the required schemas.
+See [the input formats](docs/INPUT_CONTRACT.md).
 
 ## Getting started
 
@@ -64,10 +56,7 @@ bash tools/prepare_run.sh \
   "$PD_SOURCE_ROOT/intermediate/expanded_release/reference_inputs/design/selected_pooled_class_members.tsv"
 ```
 
-The import retains the frozen participants, outcomes and resampling assignments.
-To prepare inputs from raw exports instead, follow [data preparation](00_prepare/).
-These are two different starting points; the prepared-data route does not
-repeat the earlier preprocessing.
+The import retains participants, outcomes and resampling assignments.
 
 ## Analyses
 
@@ -94,7 +83,7 @@ bash tools/run_stage.sh pdv-fit E11 0
 ```
 
 Here `E11` identifies type 2 diabetes and `0` uses all participants.
-Deletion indices `1`–`50` identify shared participant-jackknife groups.
+Deletion indices `1`–`50` identify participant-jackknife groups.
 After all required disease/deletion fits finish:
 
 ```sh
@@ -103,8 +92,7 @@ Rscript 02_pdv/plot.R "$PD_RUN_ROOT"
 ```
 
 Figure 3 also requires the principal-component results described in the
-[PDV guide](02_pdv/). Plotting reports missing inputs rather than substituting
-results from another analysis.
+[PDV guide](02_pdv/).
 
 ## Reference
 
