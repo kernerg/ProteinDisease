@@ -30,18 +30,3 @@ the renderers or collectors for supplementary outputs.
 | Supplementary Figure 14 | `figures/supplementary/prediction_sensitivities.R` |
 | Supplementary Figure 16 | `06_temporal/secondary/estimator_agreement/collect.R` |
 
-The detailed input paths are in `figures/figure_index.tsv`. Results paths are
-relative to the analyst's chosen Results directory. Missing inputs remain
-explicit; the rendering tool never runs models or replaces missing estimates.
-
-```sh
-python3 tools/render_figures.py "$PD_RUN_ROOT" --render-available \
-  --only "Figure 3" "Supplementary Figure 2"
-```
-
-Prior-design supporting analyses include frozen PPC biology, random-panel and
-individual-drug sensitivities, and the retained empirical moment validation.
-Keep those design labels in figure captions. The medication-free archived
-prediction sensitivity also omits age squared.
-
-For current limitations, see [reproduction notes](REPRODUCIBILITY.md).
